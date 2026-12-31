@@ -1,6 +1,6 @@
 ---
 title: "EDA, reprodutibilidade e literacia em IA"
-subtitle: "Encontro 1 · Análise de Dados Univariados · PPGBA/UFMS"
+subtitle: "Encontro 1 · Modelos Lineares Generalizados · PPGBA/UFMS"
 author: "Diogo B. Provete"
 date: 2026-09-21
 date-format: "D [de] MMMM [de] YYYY"
@@ -13,7 +13,7 @@ format:
     auto-stretch: false
     preview-links: auto
     history: false
-    footer: "Análise de Dados Univariados · PPGBA/UFMS · 2026/2"
+    footer: "Modelos Lineares Generalizados · PPGBA/UFMS · 2026/2"
     code-overflow: wrap
     fig-align: center
     width: 1250
@@ -33,7 +33,7 @@ execute:
 
 ## Bem-vindos {.secao}
 
-**Análise de Dados Univariados** — 45 h, cinco dias.
+**Modelos Lineares Generalizados** — 45 h, cinco dias.
 
 Quatro coisas que este curso vai tentar fazer com vocês:
 
@@ -75,38 +75,30 @@ Cada encontro abre com **20 minutos de *productive failure***:
 3. cada grupo apresenta em 1 minuto;
 4. só então eu mostro o método formal.
 
+**Perguntem durante**, não no fim. O trabalho final usa **os dados de
+vocês**: quanto mais cedo os trouxerem para as práticas, melhor. Tudo está
+em [provetelab.org/analise-dados-univariados-2026-2](https://provetelab.org/analise-dados-univariados-2026-2/).
+
 ::: {.nota}
 O objetivo não é acertar. É explicitar o que vocês já assumem sem
-perceber. Grupos são montados com formação quantitativa deliberadamente
-heterogênea.
+perceber.
 :::
-
----
-
-## Combinado
-
-- **Perguntem durante**, não no fim. Se uma coisa não fez sentido para
-  você, não fez sentido para mais três pessoas na sala.
-- Erro de modelo em aula é material didático, não constrangimento.
-- O trabalho final usa **os dados de vocês**. Quanto mais cedo vocês os
-  trouxerem para as práticas, melhor.
-- Tudo está em
-  [provetelab.org/analise-dados-univariados-2026-2](https://provetelab.org/analise-dados-univariados-2026-2/).
 
 ---
 
 ## Hoje
 
-1. *Productive failure* de abertura — 20 min
-2. O ciclo PPDAC — 20 min
-3. Os quatro princípios de Popovic et al. (2024) — 20 min
-4. Pergunta focada, HARKing e pré-registro — 30 min
-5. **Intervalo** — 15 min
-6. Exploração de dados: o protocolo em oito passos — 75 min
-7. Fluxo reprodutível: projeto, Quarto, git — 30 min
-8. Uso saudável de LLMs em estatística — 30 min
-
----
+| Bloco | Duração |
+|---|---|
+| Abertura e combinados | 10 min |
+| 1. *Productive failure* | 20 min |
+| 2. O ciclo PPDAC e os quatro princípios | 20 min |
+| 3. Pergunta focada, HARKing e pré-registro | 35 min |
+| **Intervalo** | 15 min |
+| 4. Exploração de dados: o protocolo em oito passos | 75 min |
+| 5. Fluxo reprodutível: projeto, Quarto, git | 25 min |
+| 6. Uso saudável de LLMs em estatística | 20 min |
+| Fechamento e folga para perguntas | 20 min |
 
 # 1. Productive failure {.secao}
 
@@ -182,6 +174,9 @@ foram **encontrados** numa visita a cada 15 dias". Toda a interpretação do
 modelo vive dentro dessa frase.
 :::
 
+**Uma regressão linear comum serve para uma contagem dessas?** Guardem a
+resposta.
+
 ---
 
 ## Duas coisas que o mapa já entrega
@@ -198,27 +193,7 @@ independentes. É o assunto do Encontro 7, e está embutido no desenho da
 coleta — nenhuma análise conserta isso depois.
 :::
 
----
-
-## Uma coisa que vocês já viram
-
-```{r}
-#| echo: false
-#| fig-height: 3.6
-library(ggplot2)
-ggplot(RK, aes(TOT.N)) +
-  geom_histogram(bins = 20, fill = "#1c6e8c", colour = "white") +
-  labs(x = "Anfíbios mortos por sítio", y = "Frequência") +
-  theme_minimal(base_size = 15)
-```
-
-Contagem. Só inteiros não negativos. Cauda longa à direita.
-
-**Uma regressão linear comum é apropriada aqui?** Guardem a resposta.
-
----
-
-# 2. O ciclo PPDAC {.secao}
+# 2. PPDAC e os quatro princípios {.secao}
 
 ---
 
@@ -228,7 +203,7 @@ Contagem. Só inteiros não negativos. Cauda longa à direita.
 #| echo: false
 #| fig-width: 6.4
 #| fig-height: 5.1
-#| out-width: "40%"
+#| out-width: "38%"
 #| fig-align: center
 source("../R/ppdac.R")
 ppdac_plot()
@@ -241,18 +216,6 @@ e apresentar a última volta como se fosse a primeira.
 ::: {.ref}
 Wild, C.J. & Pfannkuch, M. 1999. *International Statistical Review*.
 :::
-
----
-
-## Onde cada etapa aparece no curso
-
-| Etapa | A pergunta que ela responde | Onde aparece no curso |
-|---|---|---|
-| **Problema** | o que eu quero saber, em termos mensuráveis? | hoje, e no item 1 do trabalho final |
-| **Plano** | que dados respondem isso, e como coletá-los? | hoje (pré-registro); E7 (delineamento e dependência) |
-| **Dados** | o que eu de fato tenho, e em que estado? | hoje (EDA em 8 passos) |
-| **Análise** | que modelo corresponde a esses dados e a essa pergunta? | E2 a E9 |
-| **Conclusão** | o que posso afirmar, e com que incerteza? | E5 (escala da resposta), E9 (seleção) |
 
 ---
 
@@ -269,30 +232,24 @@ primeira manhã aqui.
 
 ---
 
-# 3. Quatro princípios {.secao}
+## Quatro princípios para o curso inteiro
 
-::: {.nota}
-Popovic, G. et al. 2024. Four principles for improved statistical
-ecology. *Methods in Ecology and Evolution* 15:266–281.
+| Princípio | O que ele pede | Onde aparece |
+|---|---|---|
+| **Pergunta focada** | uma pergunta que se responde com **um parâmetro** | hoje, bloco 3 |
+| **Modelar a dependência** | observações do mesmo transecto, poça ou indivíduo não são independentes; ignorar isso inflaciona a confiança no efeito | E7 |
+| **Tamanhos de efeito** | não só "distingo de zero?", mas quanto, em que direção e com que incerteza | E5 |
+| **Reprodutibilidade** | código, dados e ambiente que rodam do zero em outra máquina | hoje, bloco 5 |
+
+::: {.ref}
+Popovic, G. et al. 2024. *Methods in Ecology and Evolution* 15:266–281.
 :::
 
----
-
-## Por que começar por aqui
-
-Um levantamento honesto da literatura ecológica encontra os mesmos quatro
-problemas repetidamente. Eles não são de matemática — são de **prática**.
-
-1. Pergunta focada
-2. Modelagem da dependência
-3. Tamanhos de efeito
-4. Reprodutibilidade
-
-Este curso inteiro é uma tentativa de instalar esses quatro hábitos.
+# 3. A pergunta vem antes {.secao}
 
 ---
 
-## Princípio 1 — Pergunta focada
+## Pergunta focada
 
 Uma pergunta que a análise pode responder com **um parâmetro**.
 
@@ -305,94 +262,6 @@ Uma pergunta que a análise pode responder com **um parâmetro**.
 A segunda coluna já determina o modelo. A primeira permite justificar
 qualquer coisa depois.
 :::
-
----
-
-## Princípio 2 — Modelar a dependência
-
-Observações do mesmo transecto, da mesma poça, do mesmo indivíduo, do
-mesmo ano **não são independentes**.
-
-Ignorar isso não é um detalhe técnico: inflaciona a confiança em efeitos
-que talvez não existam.
-
-→ É o Encontro 7 inteiro.
-
----
-
-## Princípio 3 — Tamanhos de efeito
-
-Um valor de *p* responde "consigo distinguir de zero?".
-
-A biologia quer saber **quanto**, **em que direção** e **com que
-incerteza**.
-
-::: {.definicao}
-Coeficiente com unidade e intervalo, na escala da resposta. Sempre.
-:::
-
----
-
-## Princípio 4 — Reprodutibilidade
-
-Código e dados disponíveis, ambiente declarado, análise que roda do zero
-em outra máquina.
-
-Não é burocracia de revisor. É a única forma de você mesmo conseguir
-refazer a análise quando o revisor pedir uma alteração — dezoito meses
-depois.
-
-→ Bloco 6 de hoje.
-
----
-
-# 4. A pergunta vem antes {.secao}
-
----
-
-## HARKing
-
-::: {.definicao}
-***Hypothesizing After the Results are Known*** — formular a hipótese
-depois de ver o resultado, e apresentá-la como se fosse anterior.
-:::
-
-O problema não é olhar os dados. É **apresentar como confirmatório** o
-que foi exploratório.
-
-Consequência estatística direta: o valor de *p* deixa de significar o
-que ele afirma significar.
-
----
-
-## p-hacking
-
-Não é fraude deliberada, na maior parte das vezes. É a soma de decisões
-razoáveis tomadas uma de cada vez:
-
-- excluir aquele outlier estranho;
-- testar com e sem a covariável;
-- transformar a resposta se não der significativo;
-- parar de coletar quando *p* < 0,05;
-- analisar três respostas e reportar a que "funcionou".
-
-::: {.nota}
-Cada passo é defensável isoladamente. Juntos, garantem um resultado
-significativo a partir de ruído.
-:::
-
----
-
-## Confirmatório × exploratório
-
-| | Confirmatório | Exploratório |
-|---|---|---|
-| Hipótese | anterior aos dados | emerge dos dados |
-| Nº de modelos | poucos, definidos *a priori* | muitos |
-| Valor de *p* | interpretável | descritivo |
-| O que produz | um teste | uma hipótese para testar depois |
-
-**As duas são ciência legítima.** O que não é legítimo é trocar o rótulo.
 
 ---
 
@@ -441,6 +310,43 @@ redação — é que a análise ainda não tem alvo.
 
 ---
 
+## HARKing
+
+::: {.definicao}
+***Hypothesizing After the Results are Known*** — formular a hipótese
+depois de ver o resultado, e apresentá-la como se fosse anterior.
+:::
+
+| | Confirmatório | Exploratório |
+|---|---|---|
+| Hipótese | anterior aos dados | emerge dos dados |
+| Nº de modelos | poucos, definidos *a priori* | muitos |
+| Valor de *p* | interpretável | descritivo |
+| O que produz | um teste | uma hipótese para testar depois |
+
+**As duas são ciência legítima.** O que não é legítimo é trocar o rótulo:
+o valor de *p* deixa de significar o que afirma significar.
+
+---
+
+## p-hacking
+
+Não é fraude deliberada, na maior parte das vezes. É a soma de decisões
+razoáveis tomadas uma de cada vez:
+
+- excluir aquele outlier estranho;
+- testar com e sem a covariável;
+- transformar a resposta se não der significativo;
+- parar de coletar quando *p* < 0,05;
+- analisar três respostas e reportar a que "funcionou".
+
+::: {.nota}
+Cada passo é defensável isoladamente. Juntos, garantem um resultado
+significativo a partir de ruído.
+:::
+
+---
+
 ## Pré-registro
 
 Registrar pergunta, delineamento e plano de análise **antes** de coletar
@@ -452,35 +358,17 @@ ou de analisar.
 - em ecologia observacional, registrar **antes de olhar os dados** já
   resolve a maior parte do problema.
 
----
-
 # Intervalo {.secao}
 
 15 minutos.
 
 Na volta: o protocolo de exploração de dados, em oito passos.
 
----
-
-# 5. Exploração de dados {.secao}
+# 4. Exploração de dados {.secao}
 
 ::: {.nota}
 Protocolo de Zuur, Ieno & Elphick (2010), *Methods in Ecology and
 Evolution*; apresentação dos resultados segundo Zuur & Ieno (2016).
-:::
-
----
-
-## Por que existe um protocolo
-
-Sem protocolo, exploração vira caça ao resultado.
-
-Com protocolo, é uma **lista de verificação**: oito perguntas, na mesma
-ordem, sempre — antes de ajustar qualquer modelo.
-
-::: {.definicao}
-Explorar dados serve para detectar problemas, não para escolher a
-hipótese.
 :::
 
 ---
@@ -496,12 +384,21 @@ hipótese.
 7. Há **interações** plausíveis?
 8. As observações são **independentes**?
 
+::: {.definicao}
+É uma **lista de verificação**: as mesmas perguntas, na mesma ordem, antes
+de ajustar qualquer modelo. Serve para detectar problemas, não para
+escolher a hipótese.
+:::
+
 ---
 
 ## Antes dos oito passos: olhe {.smaller}
 
 ```{r}
-#| fig-height: 3.1
+#| echo: false
+#| fig-width: 9
+#| fig-height: 3
+library(tidyverse)
 # o anscombe vem em oito colunas: x1..x4 e y1..y4
 quarteto <- data.frame(
   conjunto = rep(1:4, each = nrow(anscombe)),
@@ -516,25 +413,13 @@ ggplot(quarteto, aes(x, y)) +
   theme_minimal(base_size = 15)
 ```
 
----
-
-## Os quatro dão os mesmos números
-
-Média de *x*, média de *y*, desvio-padrão, correlação (0,816) e reta de
-regressão ($y = 3 + 0{,}5x$): **idênticos até a segunda casa decimal**
-nos quatro conjuntos de Anscombe (1973).
+Média de *x* e de *y*, desvio-padrão, correlação (0,816) e reta de
+regressão ($y = 3 + 0{,}5x$): **idênticos até a segunda casa decimal** nos
+quatro conjuntos de Anscombe (1973).
 
 ::: {.definicao}
-Nenhuma estatística-resumo distingue os quatro. O gráfico distingue em um
-segundo. É por isso que o protocolo abaixo começa por olhar, e não por
-calcular.
-:::
-
-::: {.nota}
-O pacote [`quartets`](https://r-causal.github.io/quartets/) reúne este e
-outros conjuntos com a mesma moral — inclusive um quarteto **causal**, em
-que as quatro estruturas causais produzem números idênticos. Voltamos a
-ele no Encontro 5.
+Nenhuma dessas estatísticas distingue os quatro. O gráfico distingue em um
+segundo.
 :::
 
 ---
@@ -546,7 +431,6 @@ observação contra a ordem no arquivo.
 
 ```{r}
 #| fig-height: 3.0
-library(tidyverse)
 dados <- read_delim("../dados/dados_com_outliers_e_faltantes.csv", delim = ";")
 
 dados |>
@@ -577,10 +461,10 @@ p-hacking em ecologia.
 
 ---
 
-## Passo 2 — Homogeneidade de variância
+## Passo 2 — Homogeneidade de variância {.smaller}
 
 ```{r}
-#| fig-height: 3.2
+#| fig-height: 2.9
 rikz <- read.table("../dados/RIKZ.txt", header = TRUE, row.names = 1) |>
   mutate(Beach = factor(Beach))
 
@@ -591,27 +475,9 @@ ggplot(rikz, aes(Beach, Richness)) +
   labs(x = "Praia", y = "Riqueza de espécies")
 ```
 
----
-
-## Passo 2 — quanto difere? {.smaller}
-
-```{r}
-rikz |>
-  group_by(Beach) |>
-  summarise(n = n(), media = round(mean(Richness), 1),
-            dp = round(sd(Richness), 2), .groups = "drop")
-```
-
-Olhem a coluna `dp`: vai de **1,22** na praia 1 a **8,53** na praia 5 —
-sete vezes. Cinco amostras em cada uma, o mesmo protocolo em todas. A
-dispersão não é constante entre praias, que é exatamente o que o modelo
-linear supõe que seja.
-
-::: {.nota}
-E repare de onde vem a heterogeneidade: não de uma preditora contínua, mas
-do **agrupamento**. Isso não é ruído a corrigir — é estrutura do
-delineamento, e é o Encontro 7.
-:::
+O desvio-padrão vai de **1,22** na praia 1 a **8,53** na praia 5, com cinco
+amostras em cada. O modelo linear supõe que ele seja constante. Aqui a
+heterogeneidade vem do **agrupamento**: é o Encontro 7.
 
 ---
 
@@ -634,7 +500,8 @@ distribuição assumida, não dos dados.
 ::: {.definicao}
 Atenção: o modelo linear **não** assume que a resposta é normal. Assume
 que o **resíduo** é. Voltaremos a isso no Encontro 2 — é um dos
-mal-entendidos mais caros da estatística aplicada.
+mal-entendidos mais caros da estatística aplicada. Não escolha o modelo por
+um Shapiro–Wilk na resposta.
 :::
 
 ---
@@ -683,51 +550,19 @@ A pergunta que **não** se responde com gráfico: responde-se olhando o
 Se a resposta for sim para alguma, você precisa de efeitos aleatórios
 (Encontro 7) ou de uma estrutura de correlação.
 
----
-
-## O que NÃO fazer na exploração
-
-- Testar normalidade com Shapiro–Wilk e decidir o modelo a partir disso.
-- Rodar todas as correlações e escolher as significativas.
-- Decidir a hipótese depois de ver os gráficos e apresentá-la como
-  anterior.
-- Remover observações até o pressuposto "passar".
-
----
-
-# 6. Fluxo reprodutível {.secao}
+# 5. Fluxo reprodutível {.secao}
 
 ---
 
 ## O problema concreto
 
 Você submete. Volta em 14 meses com "refaça a Figura 3 excluindo os
-juvenis".
-
-E então: em qual das sete pastas está o script que gerou a Figura 3? Que
-versão dos dados ela usou? Por que o número na tabela não bate com o do
-texto?
-
-::: {.definicao}
-Reprodutibilidade é, antes de tudo, um favor que você faz a si mesmo.
-:::
-
-. . .
-
-> Your best collaborator is yourself six months from now, and your past
-> self doesn't answer emails.
-
----
-
-## O mesmo problema, em 2016
+juvenis". Em qual das sete pastas está o script? Que versão dos dados ele
+usou?
 
 > Dear past-Hadley: PLEASE COMMENT YOUR CODE BETTER. Love present-Hadley.
 >
 > — Hadley Wickham ([@hadleywickham](https://x.com/hadleywickham), 7 de abril de 2016)
-
-Quem escreveu boa parte do `tidyverse` também não entende o próprio código
-de seis meses atrás. A conclusão não é que ele seja desorganizado — é que
-**ninguém** consegue, e por isso o comentário não é firula.
 
 ::: {.definicao}
 Comente o **porquê**, não o quê. `# filtra juvenis` é redundante com o
@@ -737,8 +572,10 @@ não é comparável` é o que o seu eu de 2028 precisa.
 
 ---
 
-## Um projeto, um diretório
+## Um projeto, um diretório {.smaller}
 
+:::: {.columns}
+::: {.column width="48%"}
 ```
 meu-projeto/
 ├── meu-projeto.Rproj
@@ -749,14 +586,9 @@ meu-projeto/
 ├── figuras/
 └── relatorio.qmd
 ```
+:::
 
-Regra que resolve metade dos problemas: **dados brutos são
-somente-leitura**. Toda limpeza acontece em código.
-
----
-
-## Caminhos
-
+::: {.column width="52%"}
 ```{r}
 #| eval: false
 # Nunca:
@@ -766,9 +598,12 @@ read.csv("/Users/diogo/Documents/projeto-final-v3/dados.csv")
 library(here)
 read_csv(here("dados", "brutos", "anuros.csv"))
 ```
+:::
+::::
 
-`here()` resolve a partir da raiz do projeto. O script roda na sua
-máquina, na do orientando e no GitHub Actions.
+**Dados brutos são somente-leitura**: toda limpeza acontece em código. E
+`here()` resolve o caminho a partir da raiz do projeto, então o script roda
+na sua máquina e na do orientando.
 
 ::: {.nota}
 A raiz é o primeiro diretório acima com um `.Rproj` ou uma pasta `.git`.
@@ -814,37 +649,12 @@ detalhes e para quando algo der errado, [Happy Git with
 R](https://happygitwithr.com/).
 :::
 
----
-
-## FAIR
-
-Dados e código devem ser:
-
-- **F**indable — com identificador persistente (DOI);
-- **A**ccessible — em repositório público (Zenodo, Dryad, OSF);
-- **I**nteroperable — em formato aberto (`.csv`, não `.xlsx` com macro);
-- **R**eusable — com licença e dicionário de variáveis.
-
-Depositar dados aumenta citação e é exigido por um número crescente de
-periódicos.
-
----
-
-# 7. LLMs em estatística {.secao}
+# 6. LLMs em estatística {.secao}
 
 ::: {.nota}
 Cooper, N. et al. 2024. Harnessing large language models for coding,
 teaching and inclusion. *Methods in Ecology and Evolution* 15:1757–1763.
 :::
-
----
-
-## O ponto de partida
-
-Vocês já estão usando. Fingir que não é abdicar de formar critério.
-
-O objetivo deste bloco não é proibir nem endossar. É responder: **para
-que servem, para que não servem, e como declarar o uso.**
 
 ---
 
@@ -864,30 +674,27 @@ verdade.
 
 ---
 
-## Onde ajudam
+## Onde ajudam, onde fazem mal {.smaller}
 
-1. **Explicar código herdado** — o script sem comentários do orientando
-   anterior.
-2. **Comentar código próprio antigo** — aquele de seis meses atrás.
-3. **Traduzir** — exemplo em Python para R; `nlme` para `glmmTMB`.
-4. **Depurar erros crípticos** — são especialmente bons nas mensagens de
-   erro do `lme4`.
-5. **Otimizar** — um laço `for` virando `purrr::map()`.
-6. **Sugerir testes** — para quem começa a escrever funções.
+:::: {.columns}
+::: {.column width="48%"}
+**Ajudam**
 
----
+- explicar código herdado e comentar o seu, antigo;
+- traduzir: Python para R, `nlme` para `glmmTMB`;
+- depurar erros crípticos, como os do `lme4`;
+- sugerir testes para as suas funções.
+:::
 
-## Onde fazem mal
+::: {.column width="52%"}
+**Fazem mal**
 
-- **Interpretação estatística.** Vão inventar a interpretação de uma
-  variância de efeito aleatório com toda a segurança do mundo.
-- **Métodos ecológicos raros.** `Hmsc`, `mvabund`, `gllvm`, `glmmTMB`
-  com `ziformula` complexa — sub-representados no corpus, alta taxa de
-  alucinação.
-- **Matemática e lógica.** Confundem *log-odds* com *odds*, invertem
-  fórmulas.
-- **Reprodutibilidade.** Mesmo *prompt*, resposta diferente. Versão do
-  modelo agora faz parte do método.
+- **interpretação estatística**: inventam, com toda a segurança;
+- **métodos raros** (`Hmsc`, `mvabund`, `gllvm`): alta taxa de alucinação;
+- **matemática**: confundem *log-odds* com *odds*;
+- **reprodutibilidade**: mesmo *prompt*, resposta diferente.
+:::
+::::
 
 ::: {.definicao}
 Terceirize o código. Nunca terceirize o pensamento estatístico.
@@ -909,17 +716,6 @@ Terceirize o código. Nunca terceirize o pensamento estatístico.
 
 ---
 
-## Declaração e responsabilidade
-
-- Declarar **modelo, versão e que parte do código** foi gerada.
-- *Prompts* críticos vão como material suplementar.
-- **O autor responde pelo código** como se o tivesse escrito. Não existe
-  "o ChatGPT errou".
-
-Vale igual no trabalho final desta disciplina.
-
----
-
 ## As três normas que valem para vocês {.smaller .tabela-grande}
 
 | Norma | O que exige |
@@ -929,22 +725,10 @@ Vale igual no trabalho final desta disciplina.
 | [**AIdIT**](https://doi.org/10.1186/s41073-026-00230-1) (Drobniak et al. 2026) | O **formato** da declaração: ferramenta e versão, cada uso mapeado à etapa do ciclo de pesquisa, e como a saída foi verificada |
 
 ::: {.nota}
-A Portaria do CNPq é a que tem consequência administrativa para bolsista.
 As três dizem a mesma coisa em graus diferentes: **declare o que usou, e
-responda pelo que saiu**.
+responda pelo que saiu**. A do CNPq tem consequência administrativa para
+bolsista. Vale igual no trabalho final desta disciplina.
 :::
-
----
-
-## A frase para levar
-
-::: {.definicao}
-**O LLM escreve o código; você escreve a ciência.**
-:::
-
----
-
-# Fechamento {.secao}
 
 ---
 
@@ -975,7 +759,6 @@ escrevam meia página sobre o que encontraram. Vamos usar isso nas práticas
 da semana inteira, então não deixem para depois.
 
 **Daqui a pouco:** teste t, correlação e regressão deixam de ser três
-coisas.
 
 ---
 

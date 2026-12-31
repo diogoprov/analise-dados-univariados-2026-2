@@ -10,7 +10,7 @@
   <meta name="generator" content="quarto-1.8.26">
 
   <meta name="author" content="Diogo B. Provete">
-  <title>Análise de Dados Univariados – GLM I: verossimilhança, binomial e Poisson</title>
+  <title>Modelos Lineares Generalizados – GLM I: verossimilhança, binomial e Poisson</title>
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, minimal-ui">
@@ -198,9 +198,9 @@
   <script src="../site_libs/viz-1.8.2/viz.js"></script>
   <link href="../site_libs/DiagrammeR-styles-0.2/styles.css" rel="stylesheet">
   <script src="../site_libs/grViz-binding-1.0.12/grViz.js"></script>
-<meta property="og:title" content="GLM I: verossimilhança, binomial e Poisson – Análise de Dados Univariados">
-<meta property="og:description" content="Encontro 5 · Análise de Dados Univariados · PPGBA/UFMS">
-<meta property="og:site_name" content="Análise de Dados Univariados">
+<meta property="og:title" content="GLM I: verossimilhança, binomial e Poisson – Modelos Lineares Generalizados">
+<meta property="og:description" content="Encontro 5 · Modelos Lineares Generalizados · PPGBA/UFMS">
+<meta property="og:site_name" content="Modelos Lineares Generalizados">
 </head>
 <body class="quarto-light">
   <div class="reveal">
@@ -208,7 +208,7 @@
 
 <section id="title-slide" class="quarto-title-block center">
   <h1 class="title">GLM I: verossimilhança, binomial e Poisson</h1>
-  <p class="subtitle">Encontro 5 · Análise de Dados Univariados · PPGBA/UFMS</p>
+  <p class="subtitle">Encontro 5 · Modelos Lineares Generalizados · PPGBA/UFMS</p>
 
 <div class="quarto-title-authors">
 <div class="quarto-title-author">
@@ -277,9 +277,6 @@ Diogo B. Provete
 </div>
 </div>
 <p>A reta prevê valores fora de [0, 1]; o resíduo só pode assumir dois valores para cada <span class="math inline">\(x\)</span>; a variância depende da média. Três premissas violadas de uma vez.</p>
-</section>
-<section class="slide level2">
-
 </section>
 <section>
 <section id="máxima-verossimilhança" class="title-slide slide level1 secao center">
@@ -384,9 +381,7 @@ Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1</code></pre>
 <p>A diferença de <em>deviance</em> entre dois modelos aninhados segue aproximadamente uma <span class="math inline">\(\chi^2\)</span> com graus de liberdade igual à diferença de parâmetros. É o análogo do teste <em>F</em> do modelo linear.</p>
 </div>
 </section>
-<section class="slide level2">
-
-</section></section>
+</section>
 <section>
 <section id="glm-binomial" class="title-slide slide level1 secao center">
 <h1>2. GLM binomial</h1>
@@ -542,18 +537,12 @@ Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1</code></pre>
 <p><strong>Sinais</strong>: estimativa gigantesca, erro-padrão ainda maior, aviso de <code>fitted probabilities numerically 0 or 1 occurred</code>.</p>
 <p><strong>Soluções</strong>: regressão logística penalizada de Firth (<code>logistf</code>), ou priors fracamente informativas num ajuste bayesiano — que é o argumento do ROS, cap. 13.</p>
 </section>
-<section class="slide level2">
-
-</section></section>
-<section>
+</section>
 <section id="intervalo" class="title-slide slide level1 secao center">
 <h1>Intervalo</h1>
 <p>15 minutos.</p>
 <p>Na volta: GLM de Poisson: contagens e <em>offset</em>.</p>
 </section>
-<section class="slide level2">
-
-</section></section>
 <section>
 <section id="glm-poisson" class="title-slide slide level1 secao center">
 <h1>3. GLM Poisson</h1>
@@ -644,9 +633,7 @@ scale(CRC)                       1.038      0.245   4.237    0.000</code></pre>
 <p>Na Poisson, a <em>deviance</em> residual deveria ser da ordem dos graus de liberdade. Aqui é quase <strong>8 vezes</strong> maior. Isso se chama sobredispersão, e é o assunto da tarde.</p>
 </div>
 </section>
-<section class="slide level2">
-
-</section></section>
+</section>
 <section>
 <section id="interpretar-na-escala-certa" class="title-slide slide level1 secao center">
 <h1>4. Interpretar na escala certa</h1>
@@ -688,9 +675,7 @@ scale(CRC)                       1.038      0.245   4.237    0.000</code></pre>
 <p>O pacote <a href="https://easystats.github.io/report/"><code>report</code></a> escreve um primeiro rascunho desse parágrafo a partir do próprio ajuste: <code>report(m_bin)</code> devolve modelo, ajuste e cada parâmetro com intervalo, em prosa. É ponto de partida, não produto: sai em inglês, no formato da APA, e não sabe qual comparação é a biologicamente interessante. Você edita.</p>
 </div>
 </section>
-<section class="slide level2">
-
-</section></section>
+</section>
 <section>
 <section id="que-covariáveis-entram" class="title-slide slide level1 secao center">
 <h1>5. Que covariáveis entram</h1>
@@ -760,9 +745,7 @@ scale(CRC)                       1.038      0.245   4.237    0.000</code></pre>
 <p>Predizer e estimar um efeito são objetivos diferentes, e pedem modelos diferentes. Voltamos a isso no Encontro 9.</p>
 </div>
 </section>
-<section class="slide level2">
-
-</section></section>
+</section>
 <section>
 <section id="fechamento" class="title-slide slide level1 secao center">
 <h1>Fechamento</h1>
@@ -813,7 +796,7 @@ scale(CRC)                       1.038      0.245   4.237    0.000</code></pre>
     </div>
   <div class="quarto-auto-generated-content" style="display: none;">
 <div class="footer footer-default">
-<p>Análise de Dados Univariados · PPGBA/UFMS · 2026/2</p>
+<p>Modelos Lineares Generalizados · PPGBA/UFMS · 2026/2</p>
 </div>
 </div></div>
 

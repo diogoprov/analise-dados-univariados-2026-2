@@ -1,6 +1,6 @@
 ---
 title: "GLM I: verossimilhança, binomial e Poisson"
-subtitle: "Encontro 5 · Análise de Dados Univariados · PPGBA/UFMS"
+subtitle: "Encontro 5 · Modelos Lineares Generalizados · PPGBA/UFMS"
 author: "Diogo B. Provete"
 date: 2026-09-23
 date-format: "D [de] MMMM [de] YYYY"
@@ -13,7 +13,7 @@ format:
     auto-stretch: false
     preview-links: auto
     history: false
-    footer: "Análise de Dados Univariados · PPGBA/UFMS · 2026/2"
+    footer: "Modelos Lineares Generalizados · PPGBA/UFMS · 2026/2"
     code-overflow: wrap
     fig-align: center
     width: 1250
@@ -129,8 +129,6 @@ ggplot(lagartos, aes(SVL, cauda_perdida)) +
 A reta prevê valores fora de [0, 1]; o resíduo só pode assumir dois
 valores para cada $x$; a variância depende da média. Três premissas
 violadas de uma vez.
-
----
 
 # 1. Máxima verossimilhança {.secao}
 
@@ -262,8 +260,6 @@ aproximadamente uma $\chi^2$ com graus de liberdade igual à diferença de
 parâmetros. É o análogo do teste *F* do modelo linear.
 :::
 
----
-
 # 2. GLM binomial {.secao}
 
 ---
@@ -392,15 +388,11 @@ infinito.
 priors fracamente informativas num ajuste bayesiano — que é o argumento
 do ROS, cap. 13.
 
----
-
 # Intervalo {.secao}
 
 15 minutos.
 
 Na volta: GLM de Poisson: contagens e *offset*.
-
----
 
 # 3. GLM Poisson {.secao}
 
@@ -505,8 +497,6 @@ liberdade. Aqui é quase **8 vezes** maior. Isso se chama sobredispersão,
 e é o assunto da tarde.
 :::
 
----
-
 # 4. Interpretar na escala certa {.secao}
 
 ---
@@ -549,8 +539,6 @@ primeiro rascunho desse parágrafo a partir do próprio ajuste:
 prosa. É ponto de partida, não produto: sai em inglês, no formato da APA,
 e não sabe qual comparação é a biologicamente interessante. Você edita.
 :::
-
----
 
 # 5. Que covariáveis entram {.secao}
 
@@ -666,8 +654,6 @@ predição dentro da amostra.
 Predizer e estimar um efeito são objetivos diferentes, e pedem modelos
 diferentes. Voltamos a isso no Encontro 9.
 :::
-
----
 
 # Fechamento {.secao}
 

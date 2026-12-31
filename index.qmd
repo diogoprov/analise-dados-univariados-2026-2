@@ -1,5 +1,5 @@
 ---
-title: "Análise de Dados Univariados"
+title: "Modelos Lineares Generalizados"
 subtitle: "Disciplina de pós-graduação — PPG em Biologia Animal, UFMS (45 h, intensiva)"
 toc: true
 listing:
@@ -18,7 +18,7 @@ listing:
 ---
 
 ::: {.callout-tip appearance="minimal"}
-Disciplina **ANÁLISE DE DADOS UNIVARIADOS** (45 h) do Programa de
+Disciplina **MODELOS LINEARES GENERALIZADOS** (45 h) do Programa de
 Pós-Graduação em Biologia Animal da UFMS, oferecida no formato
 **intensivo** de **21 a 25 de setembro de 2026**, em dois blocos diários
 de 4,5 h. Esta página reúne os materiais públicos do curso — slides,
@@ -62,8 +62,8 @@ ciclo ele vive. Detalhes no [programa](programa.qmd).
    precisa compilar código C++ na primeira execução e pode levar alguns
    minutos.
 2. Leia [**Popovic et al. (2024)**, *Four principles for improved
-   statistical ecology*](https://doi.org/10.1111/2041-210X.14270) — discutimos os quatro princípios nos primeiros
-   30 min do Encontro 1.
+   statistical ecology*](https://doi.org/10.1111/2041-210X.14270) — discutimos os quatro princípios no
+   começo do Encontro 1.
 3. Traga **um conjunto de dados seu** (ou de um repositório aberto). Ele
    será a base do [trabalho final](trabalho-final.qmd) e vamos usá-lo nos
    exercícios sempre que possível.

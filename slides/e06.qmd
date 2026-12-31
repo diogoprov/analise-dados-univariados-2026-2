@@ -1,6 +1,6 @@
 ---
 title: "GLM II: diagnóstico, sobredispersão, zeros inflados e ordinais"
-subtitle: "Encontro 6 · Análise de Dados Univariados · PPGBA/UFMS"
+subtitle: "Encontro 6 · Modelos Lineares Generalizados · PPGBA/UFMS"
 author: "Diogo B. Provete"
 date: 2026-09-23
 date-format: "D [de] MMMM [de] YYYY"
@@ -13,7 +13,7 @@ format:
     auto-stretch: false
     preview-links: auto
     history: false
-    footer: "Análise de Dados Univariados · PPGBA/UFMS · 2026/2"
+    footer: "Modelos Lineares Generalizados · PPGBA/UFMS · 2026/2"
     code-overflow: wrap
     fig-align: center
     width: 1250
@@ -107,8 +107,6 @@ ggplot(parasitas, aes(Raillietiella_mottae)) +
 `r round(100*mean(parasitas$Raillietiella_mottae == 0))` % dos lagartos
 não têm nenhum parasita. **Em grupos:** de onde vêm esses zeros? Todos
 significam a mesma coisa?
-
----
 
 # 1. Diagnóstico {.secao}
 
@@ -206,8 +204,6 @@ testDispersion(res, plot = FALSE)       # sobredispersão
 testZeroInflation(res, plot = FALSE)    # excesso de zeros
 testOutliers(res, plot = FALSE)
 ```
-
----
 
 # 2. Sobredispersão {.secao}
 
@@ -328,15 +324,11 @@ bind_rows(
   labs(x = "Distância ao parque (m)", y = "Anfíbios mortos", colour = NULL, fill = NULL)
 ```
 
----
-
 # Intervalo {.secao}
 
 15 minutos.
 
 Na volta: zeros estruturais e zeros amostrais.
-
----
 
 # 3. Zeros {.secao}
 
@@ -515,8 +507,6 @@ A primeira está em **log da contagem esperada**; a segunda em
 infectados, mais parasitas. Não há contradição nisso --- nem haveria com
 sinais opostos: as duas partes respondem a perguntas diferentes.
 
----
-
 # 4. Respostas ordinais {.secao}
 
 ---
@@ -589,8 +579,6 @@ em todos os limiares. O `ordinal` testa isso com `nominal_test()` e, se
 falhar, permite relaxá-la termo a termo --- o código está na página do
 encontro.
 
----
-
 # 5. Como relatar {.secao}
 
 ---
@@ -619,8 +607,6 @@ o que permite ao leitor confiar no resto.
   estrutural.
 - Tratar escala ordinal como contínua para poder usar ANOVA.
 - Omitir o diagnóstico quando ele fica feio.
-
----
 
 # Fechamento {.secao}
 

@@ -6,9 +6,9 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="description" content="Ciclo PPDAC e raciocínio estatístico. Análise exploratória segundo Zuur &amp; Ieno (2016). Fluxo Quarto + git. Pergunta focada, PICO e pré-registro. Uso responsável de LLMs em estatística.">
+<meta name="description" content="Ciclo PPDAC e raciocínio estatístico. Análise exploratória segundo Zuur, Ieno &amp; Elphick (2010). Fluxo Quarto + git. Pergunta focada, HARKing e pré-registro. Uso responsável de LLMs em estatística.">
 
-<title>E1 — EDA, reprodutibilidade e literacia em IA – Análise de Dados Univariados</title>
+<title>E1 — EDA, reprodutibilidade e literacia em IA – Modelos Lineares Generalizados</title>
 <style>
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
@@ -75,9 +75,9 @@ ul.task-list li input[type="checkbox"] {
 
 
 <link rel="stylesheet" href="../../styles.css">
-<meta property="og:title" content="E1 — EDA, reprodutibilidade e literacia em IA – Análise de Dados Univariados">
-<meta property="og:description" content="Ciclo PPDAC e raciocínio estatístico. Análise exploratória segundo Zuur &amp; Ieno (2016). Fluxo Quarto + git. Pergunta focada, PICO e pré-registro. Uso responsável de LLMs em estatística.">
-<meta property="og:site_name" content="Análise de Dados Univariados">
+<meta property="og:title" content="E1 — EDA, reprodutibilidade e literacia em IA – Modelos Lineares Generalizados">
+<meta property="og:description" content="Ciclo PPDAC e raciocínio estatístico. Análise exploratória segundo Zuur, Ieno &amp; Elphick (2010). Fluxo Quarto + git. Pergunta focada, HARKing e pré-registro. Uso responsável de LLMs em estatística.">
+<meta property="og:site_name" content="Modelos Lineares Generalizados">
 </head>
 
 <body class="nav-fixed quarto-light">
@@ -88,7 +88,7 @@ ul.task-list li input[type="checkbox"] {
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a class="navbar-brand" href="../../index.html">
-    <span class="navbar-title">Análise de Dados Univariados</span>
+    <span class="navbar-title">Modelos Lineares Generalizados</span>
     </a>
   </div>
             <div id="quarto-search" class="" title="Procurar"></div>
@@ -143,6 +143,7 @@ ul.task-list li input[type="checkbox"] {
   <ul>
   <li><a href="#slides" id="toc-slides" class="nav-link active" data-scroll-target="#slides">Slides</a></li>
   <li><a href="#conteúdo" id="toc-conteúdo" class="nav-link" data-scroll-target="#conteúdo">Conteúdo</a></li>
+  <li><a href="#para-além-dos-slides" id="toc-para-além-dos-slides" class="nav-link" data-scroll-target="#para-além-dos-slides">Para além dos slides</a></li>
   <li><a href="#dados" id="toc-dados" class="nav-link" data-scroll-target="#dados">Dados</a></li>
   <li><a href="#preparação-prévia-sala-de-aula-invertida" id="toc-preparação-prévia-sala-de-aula-invertida" class="nav-link" data-scroll-target="#preparação-prévia-sala-de-aula-invertida">Preparação prévia (sala de aula invertida)</a></li>
   <li><a href="#leituras" id="toc-leituras" class="nav-link" data-scroll-target="#leituras">Leituras</a></li>
@@ -160,7 +161,7 @@ ul.task-list li input[type="checkbox"] {
 
 <div>
   <div class="description">
-    Ciclo PPDAC e raciocínio estatístico. Análise exploratória segundo Zuur &amp; Ieno (2016). Fluxo Quarto + git. Pergunta focada, PICO e pré-registro. Uso responsável de LLMs em estatística.
+    Ciclo PPDAC e raciocínio estatístico. Análise exploratória segundo Zuur, Ieno &amp; Elphick (2010). Fluxo Quarto + git. Pergunta focada, HARKing e pré-registro. Uso responsável de LLMs em estatística.
   </div>
 </div>
 
@@ -189,13 +190,65 @@ ul.task-list li input[type="checkbox"] {
 <h2 class="anchored" data-anchor-id="conteúdo">Conteúdo</h2>
 <ol type="1">
 <li><strong>Productive failure de abertura</strong> (20 min) — uma pergunta, um conjunto de dados, nenhuma instrução.</li>
-<li><strong>O ciclo PPDAC</strong> (20 min) — Problema, Plano, Dados, Análise, Conclusão: onde cada parte do curso se encaixa.</li>
-<li><strong>Os quatro princípios</strong> de Popovic et al.&nbsp;(2024) como moldura do curso (20 min).</li>
-<li><strong>Pergunta focada, PICO e pré-registro</strong> (30 min) — HARKing, p-hacking, a distinção entre análise confirmatória e exploratória, e o custo real de mudar a hipótese depois de ver os dados.</li>
-<li><strong>EDA segundo Zuur &amp; Ieno (2016)</strong> (75 min) — o protocolo em oito passos, com dados problemáticos de verdade.</li>
-<li><strong>Fluxo reprodutível</strong> (30 min) — projeto do RStudio, <code>here</code>, Quarto, git, princípios FAIR.</li>
-<li><strong>Uso saudável de LLMs em estatística</strong> (30 min) — onde ajudam, onde fazem mal, como declarar.</li>
+<li><strong>O ciclo PPDAC e os quatro princípios</strong> de Popovic et al.&nbsp;(2024) (20 min) — a moldura do curso.</li>
+<li><strong>Pergunta focada, HARKing e pré-registro</strong> (35 min) — p-hacking, a distinção entre análise confirmatória e exploratória, e o custo de mudar a hipótese depois de ver os dados.</li>
+<li><strong>EDA segundo Zuur, Ieno &amp; Elphick (2010)</strong> (75 min) — o protocolo em oito passos, com dados problemáticos de verdade.</li>
+<li><strong>Fluxo reprodutível</strong> (25 min) — projeto do RStudio, <code>here</code>, Quarto e git.</li>
+<li><strong>Uso saudável de LLMs em estatística</strong> (20 min) — onde ajudam, onde fazem mal, como declarar.</li>
 </ol>
+<p>Somam-se 10 min de abertura, 15 min de intervalo e 20 min de fechamento, com folga para perguntas.</p>
+</section>
+<section id="para-além-dos-slides" class="level2">
+<h2 class="anchored" data-anchor-id="para-além-dos-slides">Para além dos slides</h2>
+<p><strong>Onde cada etapa do PPDAC aparece no curso</strong></p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Etapa</th>
+<th>A pergunta que ela responde</th>
+<th>Onde aparece</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Problema</strong></td>
+<td>o que eu quero saber, em termos mensuráveis?</td>
+<td>E1, e no item 1 do trabalho final</td>
+</tr>
+<tr class="even">
+<td><strong>Plano</strong></td>
+<td>que dados respondem isso, e como coletá-los?</td>
+<td>E1 (pré-registro); E7 (delineamento e dependência)</td>
+</tr>
+<tr class="odd">
+<td><strong>Dados</strong></td>
+<td>o que eu de fato tenho, e em que estado?</td>
+<td>E1 (EDA em oito passos)</td>
+</tr>
+<tr class="even">
+<td><strong>Análise</strong></td>
+<td>que modelo corresponde a esses dados e a essa pergunta?</td>
+<td>E2 a E9</td>
+</tr>
+<tr class="odd">
+<td><strong>Conclusão</strong></td>
+<td>o que posso afirmar, e com que incerteza?</td>
+<td>E5 (escala da resposta), E9 (seleção)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>FAIR: como depositar dados e código</strong></p>
+<ul>
+<li><strong>F</strong>indable — com identificador persistente (DOI);</li>
+<li><strong>A</strong>ccessible — em repositório público (Zenodo, Dryad, OSF);</li>
+<li><strong>I</strong>nteroperable — em formato aberto (<code>.csv</code>, não <code>.xlsx</code> com macro);</li>
+<li><strong>R</strong>eusable — com licença e dicionário de variáveis.</li>
+</ul>
 </section>
 <section id="dados" class="level2">
 <h2 class="anchored" data-anchor-id="dados">Dados</h2>
@@ -218,12 +271,12 @@ ul.task-list li input[type="checkbox"] {
 <p><strong>Obrigatória</strong></p>
 <ul>
 <li>Popovic, G. et al.&nbsp;2024. <a href="https://doi.org/10.1111/2041-210X.14270">Four principles for improved statistical ecology</a>. <em>Methods in Ecology and Evolution</em> 15:266–281.</li>
-<li>Zuur, A.F.; Ieno, E.N. &amp; Elphick, C.S. 2010. <a href="https://doi.org/10.1111/j.2041-210X.2009.00001.x">A protocol for data exploration to avoid common statistical problems</a>. <em>Methods in Ecology and Evolution</em> 1:3–14. — o protocolo de oito passos que estrutura a tarde de hoje.</li>
+<li>Zuur, A.F.; Ieno, E.N. &amp; Elphick, C.S. 2010. <a href="https://doi.org/10.1111/j.2041-210X.2009.00001.x">A protocol for data exploration to avoid common statistical problems</a>. <em>Methods in Ecology and Evolution</em> 1:3–14. — o protocolo de oito passos que estrutura a segunda metade da manhã.</li>
 <li>Zuur, A.F. &amp; Ieno, E.N. 2016. <a href="https://doi.org/10.1111/2041-210X.12577">A protocol for conducting and presenting results of regression-type analyses</a>. <em>Methods in Ecology and Evolution</em> 7:636–645. — a continuação, do outro lado da análise: como conduzir e como relatar.</li>
 </ul>
 <p><strong>Complementar</strong></p>
 <ul>
-<li>Anscombe, F.J. 1973. <a href="https://doi.org/10.1080/00031305.1973.10478966">Graphs in statistical analysis</a>. <em>The American Statistician</em> 27:17–21. — o quarteto que abre a aula.</li>
+<li>Anscombe, F.J. 1973. <a href="https://doi.org/10.1080/00031305.1973.10478966">Graphs in statistical analysis</a>. <em>The American Statistician</em> 27:17–21. — o quarteto que abre a exploração de dados.</li>
 <li>Drobniak, S.M. et al.&nbsp;2026. <a href="https://doi.org/10.1186/s41073-026-00230-1">AIdIT: AI disclosure for Improved Transparency</a>. <em>Research Integrity and Peer Review</em>. — a declaração de uso de IA que adotamos no trabalho final.</li>
 <li>Cooper, N. et al.&nbsp;2024. <a href="https://doi.org/10.1111/2041-210X.14325">Harnessing large language models for coding, teaching and inclusion to empower research in ecology and evolution</a>. <em>Methods in Ecology and Evolution</em> 15:1757–1763.</li>
 <li>Kay, M. et al.&nbsp;2026. <a href="https://doi.org/10.1111/2041-210X.70405">A century of inertia in quantitative ecology education</a>. <em>Methods in Ecology and Evolution</em>.</li>

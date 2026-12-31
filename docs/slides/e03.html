@@ -10,7 +10,7 @@
   <meta name="generator" content="quarto-1.8.26">
 
   <meta name="author" content="Diogo B. Provete">
-  <title>Análise de Dados Univariados – ANOVA, ANCOVA e interações como modelos lineares</title>
+  <title>Modelos Lineares Generalizados – ANOVA, ANCOVA e interações como modelos lineares</title>
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, minimal-ui">
@@ -187,9 +187,9 @@
       margin-right: 0; 
     }
   </style>
-<meta property="og:title" content="ANOVA, ANCOVA e interações como modelos lineares – Análise de Dados Univariados">
-<meta property="og:description" content="Encontro 3 · Análise de Dados Univariados · PPGBA/UFMS">
-<meta property="og:site_name" content="Análise de Dados Univariados">
+<meta property="og:title" content="ANOVA, ANCOVA e interações como modelos lineares – Modelos Lineares Generalizados">
+<meta property="og:description" content="Encontro 3 · Modelos Lineares Generalizados · PPGBA/UFMS">
+<meta property="og:site_name" content="Modelos Lineares Generalizados">
 </head>
 <body class="quarto-light">
   <div class="reveal">
@@ -197,7 +197,7 @@
 
 <section id="title-slide" class="quarto-title-block center">
   <h1 class="title">ANOVA, ANCOVA e interações como modelos lineares</h1>
-  <p class="subtitle">Encontro 3 · Análise de Dados Univariados · PPGBA/UFMS</p>
+  <p class="subtitle">Encontro 3 · Modelos Lineares Generalizados · PPGBA/UFMS</p>
 
 <div class="quarto-title-authors">
 <div class="quarto-title-author">
@@ -261,9 +261,6 @@ Diogo B. Provete
 <li>o que “de forma diferente” significa exatamente — mesma média? mesma relação com o tamanho do corpo?</li>
 <li>o que pode dar errado?</li>
 </ol>
-</section>
-<section class="slide level2">
-
 </section>
 <section>
 <section id="anova-de-um-fator" class="title-slide slide level1 secao center">
@@ -410,9 +407,7 @@ Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1</code></pre>
 <p>Nesse caso o R não erra: ele descarta uma e devolve <code>NA</code> no coeficiente correspondente. Mas a escolha de qual descartar passa a ser dele, e não sua — e é por isso que existe a ideia de nível de referência.</p>
 </div>
 </section>
-<section class="slide level2">
-
-</section></section>
+</section>
 <section>
 <section id="de-onde-vem-a-tabela" class="title-slide slide level1 secao center">
 <h1>2. De onde vem a tabela</h1>
@@ -475,9 +470,7 @@ F = \frac{\text{SQ do modelo} / \text{gl do modelo}}
 <p>A ANOVA faz <strong>um</strong> teste. Quando ele indica diferença, aí sim vamos às comparações específicas — planejadas de preferência, e com correção.</p>
 </div>
 </section>
-<section class="slide level2">
-
-</section></section>
+</section>
 <section>
 <section id="dois-fatores-e-interação" class="title-slide slide level1 secao center">
 <h1>3. Dois fatores e interação</h1>
@@ -615,18 +608,12 @@ Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1</code></pre>
 <p>Eles mostram que <strong>meta-análise</strong> é especialmente vulnerável aos três, o que importa para quem for por esse caminho: razão de chances e diferença de médias padronizada vivem em escalas diferentes, e a mesma literatura pode dar respostas opostas sobre dependência de contexto conforme a métrica escolhida.</p>
 </div>
 </section>
-<section class="slide level2">
-
-</section></section>
-<section>
+</section>
 <section id="intervalo" class="title-slide slide level1 secao center">
 <h1>Intervalo</h1>
 <p>15 minutos.</p>
 <p>Na volta: ANCOVA, e por que homogeneidade de inclinações é a ausência de uma interação.</p>
 </section>
-<section class="slide level2">
-
-</section></section>
 <section>
 <section id="ancova" class="title-slide slide level1 secao center">
 <h1>4. ANCOVA</h1>
@@ -698,9 +685,7 @@ Model 2: Autotomized_tail_length ~ SVL * Sex
 </div>
 <p>Com interação no modelo, <strong>sempre centre a covariável</strong> antes de interpretar efeitos principais.</p>
 </section>
-<section class="slide level2">
-
-</section></section>
+</section>
 <section>
 <section id="somas-de-quadrados" class="title-slide slide level1 secao center">
 <h1>5. Somas de quadrados</h1>
@@ -820,9 +805,7 @@ Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1</code></pre>
 </table>
 <p><strong>Sempre relate qual tipo usou.</strong> Sem isso, a tabela não é reproduzível.</p>
 </section>
-<section class="slide level2">
-
-</section></section>
+</section>
 <section>
 <section id="comparações" class="title-slide slide level1 secao center">
 <h1>6. Comparações</h1>
@@ -903,9 +886,7 @@ P value adjustment: tukey method for comparing a family of 3 estimates </code></
 <p>Nenhuma correção conserta o problema de ter decidido as comparações depois de ver os dados. Isso é conteúdo do Encontro 1.</p>
 </div>
 </section>
-<section class="slide level2">
-
-</section></section>
+</section>
 <section>
 <section id="como-relatar" class="title-slide slide level1 secao center">
 <h1>7. Como relatar</h1>
@@ -937,9 +918,7 @@ P value adjustment: tukey method for comparing a family of 3 estimates </code></
 </div>
 </div>
 </section>
-<section class="slide level2">
-
-</section></section>
+</section>
 <section>
 <section id="fechamento" class="title-slide slide level1 secao center">
 <h1>Fechamento</h1>
@@ -990,7 +969,7 @@ P value adjustment: tukey method for comparing a family of 3 estimates </code></
     </div>
   <div class="quarto-auto-generated-content" style="display: none;">
 <div class="footer footer-default">
-<p>Análise de Dados Univariados · PPGBA/UFMS · 2026/2</p>
+<p>Modelos Lineares Generalizados · PPGBA/UFMS · 2026/2</p>
 </div>
 </div></div>
 

@@ -10,7 +10,7 @@
   <meta name="generator" content="quarto-1.8.26">
 
   <meta name="author" content="Diogo B. Provete">
-  <title>Análise de Dados Univariados – GLM II: diagnóstico, sobredispersão, zeros inflados e ordinais</title>
+  <title>Modelos Lineares Generalizados – GLM II: diagnóstico, sobredispersão, zeros inflados e ordinais</title>
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, minimal-ui">
@@ -187,9 +187,9 @@
       margin-right: 0; 
     }
   </style>
-<meta property="og:title" content="GLM II: diagnóstico, sobredispersão, zeros inflados e ordinais – Análise de Dados Univariados">
-<meta property="og:description" content="Encontro 6 · Análise de Dados Univariados · PPGBA/UFMS">
-<meta property="og:site_name" content="Análise de Dados Univariados">
+<meta property="og:title" content="GLM II: diagnóstico, sobredispersão, zeros inflados e ordinais – Modelos Lineares Generalizados">
+<meta property="og:description" content="Encontro 6 · Modelos Lineares Generalizados · PPGBA/UFMS">
+<meta property="og:site_name" content="Modelos Lineares Generalizados">
 </head>
 <body class="quarto-light">
   <div class="reveal">
@@ -197,7 +197,7 @@
 
 <section id="title-slide" class="quarto-title-block center">
   <h1 class="title">GLM II: diagnóstico, sobredispersão, zeros inflados e ordinais</h1>
-  <p class="subtitle">Encontro 6 · Análise de Dados Univariados · PPGBA/UFMS</p>
+  <p class="subtitle">Encontro 6 · Modelos Lineares Generalizados · PPGBA/UFMS</p>
 
 <div class="quarto-title-authors">
 <div class="quarto-title-author">
@@ -261,9 +261,6 @@ Diogo B. Provete
 </div>
 </div>
 <p>80 % dos lagartos não têm nenhum parasita. <strong>Em grupos:</strong> de onde vêm esses zeros? Todos significam a mesma coisa?</p>
-</section>
-<section class="slide level2">
-
 </section>
 <section>
 <section id="diagnóstico" class="title-slide slide level1 secao center">
@@ -407,9 +404,7 @@ outlier frequency (expected: 0.00365384615384615 )
 </div>
 </div>
 </section>
-<section class="slide level2">
-
-</section></section>
+</section>
 <section>
 <section id="sobredispersão" class="title-slide slide level1 secao center">
 <h1>2. Sobredispersão</h1>
@@ -543,18 +538,12 @@ poisson 634.5 240.9 2  &lt;0.001</code></pre>
 </div>
 </div>
 </section>
-<section class="slide level2">
-
-</section></section>
-<section>
+</section>
 <section id="intervalo" class="title-slide slide level1 secao center">
 <h1>Intervalo</h1>
 <p>15 minutos.</p>
 <p>Na volta: zeros estruturais e zeros amostrais.</p>
 </section>
-<section class="slide level2">
-
-</section></section>
 <section>
 <section id="zeros" class="title-slide slide level1 secao center">
 <h1>3. Zeros</h1>
@@ -733,9 +722,7 @@ attr(,"ddf")
 </div>
 <p>A primeira está em <strong>log da contagem esperada</strong>; a segunda em <strong>log-<em>odds</em> de ser zero estrutural</strong>. Aqui os sinais coincidem: <em>Phyllopezus pollicaris</em> tem mais chance de zero estrutural e, entre os infectados, mais parasitas. Não há contradição nisso — nem haveria com sinais opostos: as duas partes respondem a perguntas diferentes.</p>
 </section>
-<section class="slide level2">
-
-</section></section>
+</section>
 <section>
 <section id="respostas-ordinais" class="title-slide slide level1 secao center">
 <h1>4. Respostas ordinais</h1>
@@ -796,9 +783,7 @@ Time3h            -3.356      0.780  -4.301    0.000</code></pre>
 <h2>Verificando a premissa</h2>
 <p>A premissa de <em>odds</em> proporcionais é que o efeito da preditora é o mesmo em todos os limiares. O <code>ordinal</code> testa isso com <code>nominal_test()</code> e, se falhar, permite relaxá-la termo a termo — o código está na página do encontro.</p>
 </section>
-<section class="slide level2">
-
-</section></section>
+</section>
 <section>
 <section id="como-relatar" class="title-slide slide level1 secao center">
 <h1>5. Como relatar</h1>
@@ -823,9 +808,7 @@ Time3h            -3.356      0.780  -4.301    0.000</code></pre>
 <li>Omitir o diagnóstico quando ele fica feio.</li>
 </ul>
 </section>
-<section class="slide level2">
-
-</section></section>
+</section>
 <section>
 <section id="fechamento" class="title-slide slide level1 secao center">
 <h1>Fechamento</h1>
@@ -876,7 +859,7 @@ Time3h            -3.356      0.780  -4.301    0.000</code></pre>
     </div>
   <div class="quarto-auto-generated-content" style="display: none;">
 <div class="footer footer-default">
-<p>Análise de Dados Univariados · PPGBA/UFMS · 2026/2</p>
+<p>Modelos Lineares Generalizados · PPGBA/UFMS · 2026/2</p>
 </div>
 </div></div>
 

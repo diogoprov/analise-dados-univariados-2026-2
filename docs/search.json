@@ -1444,63 +1444,63 @@
   {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "Análise de Dados Univariados",
+    "title": "Modelos Lineares Generalizados",
     "section": "",
-    "text": "Disciplina ANÁLISE DE DADOS UNIVARIADOS (45 h) do Programa de Pós-Graduação em Biologia Animal da UFMS, oferecida no formato intensivo de 21 a 25 de setembro de 2026, em dois blocos diários de 4,5 h. Esta página reúne os materiais públicos do curso — slides, scripts R, conjuntos de dados e leituras."
+    "text": "Disciplina MODELOS LINEARES GENERALIZADOS (45 h) do Programa de Pós-Graduação em Biologia Animal da UFMS, oferecida no formato intensivo de 21 a 25 de setembro de 2026, em dois blocos diários de 4,5 h. Esta página reúne os materiais públicos do curso — slides, scripts R, conjuntos de dados e leituras."
   },
   {
     "objectID": "index.html#o-curso-em-uma-frase",
     "href": "index.html#o-curso-em-uma-frase",
-    "title": "Análise de Dados Univariados",
+    "title": "Modelos Lineares Generalizados",
     "section": "O curso em uma frase",
     "text": "O curso em uma frase\nPraticamente tudo o que você aprendeu como “teste estatístico” é um modelo linear com uma matriz de delineamento diferente. A partir daí, o caminho é sempre o mesmo: relaxar uma premissa de cada vez — distribuição da resposta (GLM), independência das observações (GLMM), incerteza sobre qual modelo usar (seleção de modelos) e incerteza sobre os próprios parâmetros (inferência bayesiana)."
   },
   {
     "objectID": "index.html#como-pensamos-aqui-o-ciclo-ppdac",
     "href": "index.html#como-pensamos-aqui-o-ciclo-ppdac",
-    "title": "Análise de Dados Univariados",
+    "title": "Modelos Lineares Generalizados",
     "section": "Como pensamos aqui: o ciclo PPDAC",
     "text": "Como pensamos aqui: o ciclo PPDAC\n\n\n\n\n\n\n\n\n\nProblema → Plano → Dados → Análise → Conclusão (Wild & Pfannkuch 1999). Todo encontro começa indicando em que etapa do ciclo ele vive. Detalhes no programa."
   },
   {
     "objectID": "index.html#cronograma",
     "href": "index.html#cronograma",
-    "title": "Análise de Dados Univariados",
+    "title": "Modelos Lineares Generalizados",
     "section": "Cronograma",
-    "text": "Cronograma\n\n\n\n\n\n\nEnc.\n\n\n\nTópico\n\n\n\nConteúdo\n\n\n\n\n\n\n\n\n1\n\n\nE1 — EDA, reprodutibilidade e literacia em IA\n\n\nCiclo PPDAC e raciocínio estatístico. Análise exploratória segundo Zuur & Ieno (2016). Fluxo Quarto + git. Pergunta focada, PICO e pré-registro. Uso responsável de LLMs em estatística.\n\n\n\n\n\n\n2\n\n\nE2 — O modelo linear como arcabouço unificador\n\n\nTeste t e regressão como o mesmo lm(). Matriz de delineamento explicitada. Dummy e effect coding, contr.treatment e contr.sum. Interpretação de coeficientes.\n\n\n\n\n\n\n3\n\n\nE3 — ANOVA, ANCOVA e interações como modelos lineares\n\n\nANOVA de um e dois fatores, ANCOVA e interações escritas como lm(). Somas de quadrados tipo I, II e III. Comparações planejadas com emmeans.\n\n\n\n\n\n\n4\n\n\nE4 — Distribuições de probabilidade e a família exponencial\n\n\nNormal, Gamma, Binomial, Poisson e binomial negativa como família exponencial. Simulação em R. O que a função de ligação resolve.\n\n\n\n\n\n\n5\n\n\nE5 — GLM I: verossimilhança, binomial e Poisson\n\n\nMáxima verossimilhança. Regressão logística e de Poisson. Escala do preditor linear versus escala da resposta. DAGs e raciocínio causal na escolha de covariáveis.\n\n\n\n\n\n\n6\n\n\nE6 — GLM II: diagnóstico, sobredispersão, zeros inflados e ordinais\n\n\nResíduos quantílicos com DHARMa. Sobredispersão: quasi-Poisson e binomial negativa. Modelos ZIP, ZINB e hurdle com glmmTMB. Regressão ordinal com ordinal::clm.\n\n\n\n\n\n\n7\n\n\nE7 — GLMM I: por que efeitos aleatórios\n\n\nPseudorreplicação. O que um efeito aleatório é e o que estima. Intercepto e inclinação aleatórios. Anatomia de lmer e glmer. ICC e graus de liberdade.\n\n\n\n\n\n\n8\n\n\nE8 — GLMM II: lme4, glmmTMB e a ponte bayesiana\n\n\nAjuste e diagnóstico de GLMM. Convergência. lme4 versus glmmTMB. O mesmo modelo reajustado em brms: priors, MCMC, pp_check() e relato BARG.\n\n\n\n\n\n\n9\n\n\nE9 — Teoria da informação e seleção de modelos\n\n\nDivergência de Kullback–Leibler e AIC. AICc, BIC, pesos de Akaike e razões de evidência. Model averaging. Crítica ao dredge. LOO e WAIC.\n\n\n\n\n\n\n10\n\n\nE10 — Clínica Estatística e apresentação de resultados\n\n\nConsultoria sobre os dados de cada aluno, com toda a turma junto. Apresentação dos resultados preliminares. Encerramento e caminhos depois do curso.\n\n\n\n\n\n\nNenhum item correspondente"
+    "text": "Cronograma\n\n\n\n\n\n\nEnc.\n\n\n\nTópico\n\n\n\nConteúdo\n\n\n\n\n\n\n\n\n1\n\n\nE1 — EDA, reprodutibilidade e literacia em IA\n\n\nCiclo PPDAC e raciocínio estatístico. Análise exploratória segundo Zuur, Ieno & Elphick (2010). Fluxo Quarto + git. Pergunta focada, HARKing e pré-registro. Uso responsável de LLMs em estatística.\n\n\n\n\n\n\n2\n\n\nE2 — O modelo linear como arcabouço unificador\n\n\nTeste t e regressão como o mesmo lm(). Matriz de delineamento explicitada. Dummy e effect coding, contr.treatment e contr.sum. Interpretação de coeficientes.\n\n\n\n\n\n\n3\n\n\nE3 — ANOVA, ANCOVA e interações como modelos lineares\n\n\nANOVA de um e dois fatores, ANCOVA e interações escritas como lm(). Somas de quadrados tipo I, II e III. Comparações planejadas com emmeans.\n\n\n\n\n\n\n4\n\n\nE4 — Distribuições de probabilidade e a família exponencial\n\n\nNormal, Gamma, Binomial, Poisson e binomial negativa como família exponencial. Simulação em R. O que a função de ligação resolve.\n\n\n\n\n\n\n5\n\n\nE5 — GLM I: verossimilhança, binomial e Poisson\n\n\nMáxima verossimilhança. Regressão logística e de Poisson. Escala do preditor linear versus escala da resposta. DAGs e raciocínio causal na escolha de covariáveis.\n\n\n\n\n\n\n6\n\n\nE6 — GLM II: diagnóstico, sobredispersão, zeros inflados e ordinais\n\n\nResíduos quantílicos com DHARMa. Sobredispersão: quasi-Poisson e binomial negativa. Modelos ZIP, ZINB e hurdle com glmmTMB. Regressão ordinal com ordinal::clm.\n\n\n\n\n\n\n7\n\n\nE7 — GLMM I: por que efeitos aleatórios\n\n\nPseudorreplicação. O que um efeito aleatório é e o que estima. Intercepto e inclinação aleatórios. Anatomia de lmer e glmer. ICC e graus de liberdade.\n\n\n\n\n\n\n8\n\n\nE8 — GLMM II: lme4, glmmTMB e a ponte bayesiana\n\n\nAjuste e diagnóstico de GLMM. Convergência. lme4 versus glmmTMB. O mesmo modelo reajustado em brms: priors, MCMC, pp_check() e relato BARG.\n\n\n\n\n\n\n9\n\n\nE9 — Teoria da informação e seleção de modelos\n\n\nDivergência de Kullback–Leibler e AIC. AICc, BIC, pesos de Akaike e razões de evidência. Model averaging. Crítica ao dredge. LOO e WAIC.\n\n\n\n\n\n\n10\n\n\nE10 — Clínica Estatística e apresentação de resultados\n\n\nConsultoria sobre os dados de cada aluno, com toda a turma junto. Apresentação dos resultados preliminares. Encerramento e caminhos depois do curso.\n\n\n\n\n\n\nNenhum item correspondente"
   },
   {
     "objectID": "index.html#antes-do-primeiro-dia",
     "href": "index.html#antes-do-primeiro-dia",
-    "title": "Análise de Dados Univariados",
+    "title": "Modelos Lineares Generalizados",
     "section": "Antes do primeiro dia",
-    "text": "Antes do primeiro dia\n\nSiga o roteiro de instalação. Chegue com R, RStudio, Quarto e os pacotes já funcionando — inclusive o brms, que precisa compilar código C++ na primeira execução e pode levar alguns minutos.\nLeia Popovic et al. (2024), Four principles for improved statistical ecology — discutimos os quatro princípios nos primeiros 30 min do Encontro 1.\nTraga um conjunto de dados seu (ou de um repositório aberto). Ele será a base do trabalho final e vamos usá-lo nos exercícios sempre que possível."
+    "text": "Antes do primeiro dia\n\nSiga o roteiro de instalação. Chegue com R, RStudio, Quarto e os pacotes já funcionando — inclusive o brms, que precisa compilar código C++ na primeira execução e pode levar alguns minutos.\nLeia Popovic et al. (2024), Four principles for improved statistical ecology — discutimos os quatro princípios no começo do Encontro 1.\nTraga um conjunto de dados seu (ou de um repositório aberto). Ele será a base do trabalho final e vamos usá-lo nos exercícios sempre que possível."
   },
   {
     "objectID": "index.html#como-este-material-está-organizado",
     "href": "index.html#como-este-material-está-organizado",
-    "title": "Análise de Dados Univariados",
+    "title": "Modelos Lineares Generalizados",
     "section": "Como este material está organizado",
     "text": "Como este material está organizado\nCada encontro tem uma página própria com os slides, o script da prática, os dados usados e as leituras. Os slides são documentos Quarto — o código R que aparece neles foi de fato executado na renderização, e você pode copiá-lo e rodar.\nTodo o material está em https://github.com/diogoprov/analise-dados-univariados-2026-2. Correções e sugestões são bem-vindas via issue ou pull request."
   },
   {
     "objectID": "index.html#metodologia",
     "href": "index.html#metodologia",
-    "title": "Análise de Dados Univariados",
+    "title": "Modelos Lineares Generalizados",
     "section": "Metodologia",
     "text": "Metodologia\nCada encontro abre com 20 min de productive failure (Kay et al. 2026): apresento uma pergunta ecológica e um conjunto de dados, e vocês, em grupos pequenos e deliberadamente heterogêneos quanto à formação quantitativa, propõem uma análise antes de eu apresentar o método. O objetivo não é acertar — é explicitar premissas e dificuldades. Depois disso, exposição e prática em R."
   },
   {
     "objectID": "index.html#avaliação",
     "href": "index.html#avaliação",
-    "title": "Análise de Dados Univariados",
+    "title": "Modelos Lineares Generalizados",
     "section": "Avaliação",
     "text": "Avaliação\nUm relatório Quarto reproduzível com dados próprios ou de repositório aberto. Ver trabalho final para a estrutura esperada e os critérios."
   },
   {
     "objectID": "index.html#contato",
     "href": "index.html#contato",
-    "title": "Análise de Dados Univariados",
+    "title": "Modelos Lineares Generalizados",
     "section": "Contato",
     "text": "Contato\nProf. Diogo B. Provete — diogo.provete@ufms.br · Biodiversity Synthesis Lab"
   },
@@ -1740,7 +1740,7 @@
     "href": "encontros/e01-eda-reprodutibilidade/index.html#conteúdo",
     "title": "E1 — EDA, reprodutibilidade e literacia em IA",
     "section": "Conteúdo",
-    "text": "Conteúdo\n\nProductive failure de abertura (20 min) — uma pergunta, um conjunto de dados, nenhuma instrução.\nO ciclo PPDAC (20 min) — Problema, Plano, Dados, Análise, Conclusão: onde cada parte do curso se encaixa.\nOs quatro princípios de Popovic et al. (2024) como moldura do curso (20 min).\nPergunta focada, PICO e pré-registro (30 min) — HARKing, p-hacking, a distinção entre análise confirmatória e exploratória, e o custo real de mudar a hipótese depois de ver os dados.\nEDA segundo Zuur & Ieno (2016) (75 min) — o protocolo em oito passos, com dados problemáticos de verdade.\nFluxo reprodutível (30 min) — projeto do RStudio, here, Quarto, git, princípios FAIR.\nUso saudável de LLMs em estatística (30 min) — onde ajudam, onde fazem mal, como declarar."
+    "text": "Conteúdo\n\nProductive failure de abertura (20 min) — uma pergunta, um conjunto de dados, nenhuma instrução.\nO ciclo PPDAC e os quatro princípios de Popovic et al. (2024) (20 min) — a moldura do curso.\nPergunta focada, HARKing e pré-registro (35 min) — p-hacking, a distinção entre análise confirmatória e exploratória, e o custo de mudar a hipótese depois de ver os dados.\nEDA segundo Zuur, Ieno & Elphick (2010) (75 min) — o protocolo em oito passos, com dados problemáticos de verdade.\nFluxo reprodutível (25 min) — projeto do RStudio, here, Quarto e git.\nUso saudável de LLMs em estatística (20 min) — onde ajudam, onde fazem mal, como declarar.\n\nSomam-se 10 min de abertura, 15 min de intervalo e 20 min de fechamento, com folga para perguntas."
   },
   {
     "objectID": "encontros/e01-eda-reprodutibilidade/index.html#dados",
@@ -1761,7 +1761,7 @@
     "href": "encontros/e01-eda-reprodutibilidade/index.html#leituras",
     "title": "E1 — EDA, reprodutibilidade e literacia em IA",
     "section": "Leituras",
-    "text": "Leituras\nObrigatória\n\nPopovic, G. et al. 2024. Four principles for improved statistical ecology. Methods in Ecology and Evolution 15:266–281.\nZuur, A.F.; Ieno, E.N. & Elphick, C.S. 2010. A protocol for data exploration to avoid common statistical problems. Methods in Ecology and Evolution 1:3–14. — o protocolo de oito passos que estrutura a tarde de hoje.\nZuur, A.F. & Ieno, E.N. 2016. A protocol for conducting and presenting results of regression-type analyses. Methods in Ecology and Evolution 7:636–645. — a continuação, do outro lado da análise: como conduzir e como relatar.\n\nComplementar\n\nAnscombe, F.J. 1973. Graphs in statistical analysis. The American Statistician 27:17–21. — o quarteto que abre a aula.\nDrobniak, S.M. et al. 2026. AIdIT: AI disclosure for Improved Transparency. Research Integrity and Peer Review. — a declaração de uso de IA que adotamos no trabalho final.\nCooper, N. et al. 2024. Harnessing large language models for coding, teaching and inclusion to empower research in ecology and evolution. Methods in Ecology and Evolution 15:1757–1763.\nKay, M. et al. 2026. A century of inertia in quantitative ecology education. Methods in Ecology and Evolution.\nWild, C.J. & Pfannkuch, M. 1999. Statistical thinking in empirical enquiry. International Statistical Review 67:223–248. — origem do ciclo PPDAC."
+    "text": "Leituras\nObrigatória\n\nPopovic, G. et al. 2024. Four principles for improved statistical ecology. Methods in Ecology and Evolution 15:266–281.\nZuur, A.F.; Ieno, E.N. & Elphick, C.S. 2010. A protocol for data exploration to avoid common statistical problems. Methods in Ecology and Evolution 1:3–14. — o protocolo de oito passos que estrutura a segunda metade da manhã.\nZuur, A.F. & Ieno, E.N. 2016. A protocol for conducting and presenting results of regression-type analyses. Methods in Ecology and Evolution 7:636–645. — a continuação, do outro lado da análise: como conduzir e como relatar.\n\nComplementar\n\nAnscombe, F.J. 1973. Graphs in statistical analysis. The American Statistician 27:17–21. — o quarteto que abre a exploração de dados.\nDrobniak, S.M. et al. 2026. AIdIT: AI disclosure for Improved Transparency. Research Integrity and Peer Review. — a declaração de uso de IA que adotamos no trabalho final.\nCooper, N. et al. 2024. Harnessing large language models for coding, teaching and inclusion to empower research in ecology and evolution. Methods in Ecology and Evolution 15:1757–1763.\nKay, M. et al. 2026. A century of inertia in quantitative ecology education. Methods in Ecology and Evolution.\nWild, C.J. & Pfannkuch, M. 1999. Statistical thinking in empirical enquiry. International Statistical Review 67:223–248. — origem do ciclo PPDAC."
   },
   {
     "objectID": "encontros/e01-eda-reprodutibilidade/index.html#recursos-externos",
@@ -2069,7 +2069,7 @@
     "href": "slides/e01.html#bem-vindos",
     "title": "EDA, reprodutibilidade e literacia em IA",
     "section": "Bem-vindos",
-    "text": "Bem-vindos\nAnálise de Dados Univariados — 45 h, cinco dias.\nQuatro coisas que este curso vai tentar fazer com vocês:\n\nmostrar que o que vocês aprenderam como uma coleção de testes é um modelo só;\ndar critério para escolher a distribuição da resposta, em vez de transformar os dados até que fiquem normais;\ntornar o diagnóstico de modelo um hábito, não uma formalidade;\ndeixar vocês capazes de ler um artigo com GLMM e saber se ele está certo."
+    "text": "Bem-vindos\nModelos Lineares Generalizados — 45 h, cinco dias.\nQuatro coisas que este curso vai tentar fazer com vocês:\n\nmostrar que o que vocês aprenderam como uma coleção de testes é um modelo só;\ndar critério para escolher a distribuição da resposta, em vez de transformar os dados até que fiquem normais;\ntornar o diagnóstico de modelo um hábito, não uma formalidade;\ndeixar vocês capazes de ler um artigo com GLMM e saber se ele está certo."
   },
   {
     "objectID": "slides/e01.html#o-curso-em-uma-frase",
@@ -2083,7 +2083,7 @@
     "href": "slides/e01.html#como-as-aulas-funcionam",
     "title": "EDA, reprodutibilidade e literacia em IA",
     "section": "Como as aulas funcionam",
-    "text": "Como as aulas funcionam\nCada encontro abre com 20 minutos de productive failure:\n\neu apresento uma pergunta e um conjunto de dados;\nvocês, em grupos de 3 ou 4, escrevem como analisariam — antes de eu ensinar o método;\ncada grupo apresenta em 1 minuto;\nsó então eu mostro o método formal.\n\n\nO objetivo não é acertar. É explicitar o que vocês já assumem sem perceber. Grupos são montados com formação quantitativa deliberadamente heterogênea."
+    "text": "Como as aulas funcionam\nCada encontro abre com 20 minutos de productive failure:\n\neu apresento uma pergunta e um conjunto de dados;\nvocês, em grupos de 3 ou 4, escrevem como analisariam — antes de eu ensinar o método;\ncada grupo apresenta em 1 minuto;\nsó então eu mostro o método formal.\n\nPerguntem durante, não no fim. O trabalho final usa os dados de vocês: quanto mais cedo os trouxerem para as práticas, melhor. Tudo está em provetelab.org/analise-dados-univariados-2026-2.\n\nO objetivo não é acertar. É explicitar o que vocês já assumem sem perceber."
   },
   {
     "objectID": "slides/e01.html#combinado",
@@ -2097,7 +2097,7 @@
     "href": "slides/e01.html#hoje",
     "title": "EDA, reprodutibilidade e literacia em IA",
     "section": "Hoje",
-    "text": "Hoje\n\nProductive failure de abertura — 20 min\nO ciclo PPDAC — 20 min\nOs quatro princípios de Popovic et al. (2024) — 20 min\nPergunta focada, HARKing e pré-registro — 30 min\nIntervalo — 15 min\nExploração de dados: o protocolo em oito passos — 75 min\nFluxo reprodutível: projeto, Quarto, git — 30 min\nUso saudável de LLMs em estatística — 30 min"
+    "text": "Hoje\n\n\n\nBloco\nDuração\n\n\n\n\nAbertura e combinados\n10 min\n\n\n1. Productive failure\n20 min\n\n\n2. O ciclo PPDAC e os quatro princípios\n20 min\n\n\n3. Pergunta focada, HARKing e pré-registro\n35 min\n\n\nIntervalo\n15 min\n\n\n4. Exploração de dados: o protocolo em oito passos\n75 min\n\n\n5. Fluxo reprodutível: projeto, Quarto, git\n25 min\n\n\n6. Uso saudável de LLMs em estatística\n20 min\n\n\nFechamento e folga para perguntas\n20 min"
   },
   {
     "objectID": "slides/e01.html#o-problema",
@@ -2216,7 +2216,7 @@
     "href": "slides/e01.html#harking",
     "title": "EDA, reprodutibilidade e literacia em IA",
     "section": "HARKing",
-    "text": "HARKing\n\nHypothesizing After the Results are Known — formular a hipótese depois de ver o resultado, e apresentá-la como se fosse anterior.\n\nO problema não é olhar os dados. É apresentar como confirmatório o que foi exploratório.\nConsequência estatística direta: o valor de p deixa de significar o que ele afirma significar."
+    "text": "HARKing\n\nHypothesizing After the Results are Known — formular a hipótese depois de ver o resultado, e apresentá-la como se fosse anterior.\n\n\n\n\n\nConfirmatório\nExploratório\n\n\n\n\nHipótese\nanterior aos dados\nemerge dos dados\n\n\nNº de modelos\npoucos, definidos a priori\nmuitos\n\n\nValor de p\ninterpretável\ndescritivo\n\n\nO que produz\num teste\numa hipótese para testar depois\n\n\n\nAs duas são ciência legítima. O que não é legítimo é trocar o rótulo: o valor de p deixa de significar o que afirma significar."
   },
   {
     "objectID": "slides/e01.html#p-hacking",
@@ -2265,14 +2265,14 @@
     "href": "slides/e01.html#os-oito-passos",
     "title": "EDA, reprodutibilidade e literacia em IA",
     "section": "Os oito passos",
-    "text": "Os oito passos\n\nHá outliers na resposta e nas preditoras?\nA variância é homogênea?\nQual a distribuição da resposta?\nHá excesso de zeros?\nHá colinearidade entre preditoras?\nComo é a relação entre resposta e preditoras?\nHá interações plausíveis?\nAs observações são independentes?"
+    "text": "Os oito passos\n\nHá outliers na resposta e nas preditoras?\nA variância é homogênea?\nQual a distribuição da resposta?\nHá excesso de zeros?\nHá colinearidade entre preditoras?\nComo é a relação entre resposta e preditoras?\nHá interações plausíveis?\nAs observações são independentes?\n\n\nÉ uma lista de verificação: as mesmas perguntas, na mesma ordem, antes de ajustar qualquer modelo. Serve para detectar problemas, não para escolher a hipótese."
   },
   {
     "objectID": "slides/e01.html#antes-dos-oito-passos-olhe",
     "href": "slides/e01.html#antes-dos-oito-passos-olhe",
     "title": "EDA, reprodutibilidade e literacia em IA",
     "section": "Antes dos oito passos: olhe",
-    "text": "Antes dos oito passos: olhe\n\n# o anscombe vem em oito colunas: x1..x4 e y1..y4\nquarteto &lt;- data.frame(\n  conjunto = rep(1:4, each = nrow(anscombe)),\n  x = unlist(anscombe[, 1:4]),\n  y = unlist(anscombe[, 5:8])\n)\n\nggplot(quarteto, aes(x, y)) +\n  geom_smooth(method = \"lm\", se = FALSE, colour = \"#96661f\", linewidth = .8) +\n  geom_point(size = 2, colour = \"#1c6e8c\") +\n  facet_wrap(~ conjunto, nrow = 1) +\n  theme_minimal(base_size = 15)"
+    "text": "Antes dos oito passos: olhe\n\n\n\n\n\n\n\n\n\nMédia de x e de y, desvio-padrão, correlação (0,816) e reta de regressão (\\(y = 3 + 0{,}5x\\)): idênticos até a segunda casa decimal nos quatro conjuntos de Anscombe (1973).\n\nNenhuma dessas estatísticas distingue os quatro. O gráfico distingue em um segundo."
   },
   {
     "objectID": "slides/e01.html#os-quatro-dão-os-mesmos-números",
@@ -2286,7 +2286,7 @@
     "href": "slides/e01.html#passo-1-outliers",
     "title": "EDA, reprodutibilidade e literacia em IA",
     "section": "Passo 1 — Outliers",
-    "text": "Passo 1 — Outliers\nO gráfico de Cleveland é mais informativo que o boxplot: mostra cada observação contra a ordem no arquivo.\n\nlibrary(tidyverse)\ndados &lt;- read_delim(\"../dados/dados_com_outliers_e_faltantes.csv\", delim = \";\")\n\ndados |&gt;\n  mutate(ordem = row_number()) |&gt;\n  ggplot(aes(x = Pontuacao, y = ordem, colour = Grupo)) +\n  geom_point() +\n  scale_colour_manual(values = c(\"#1c6e8c\", \"#96661f\")) +\n  labs(x = \"Valor observado\", y = \"Ordem no arquivo\") +\n  theme_minimal(base_size = 15)"
+    "text": "Passo 1 — Outliers\nO gráfico de Cleveland é mais informativo que o boxplot: mostra cada observação contra a ordem no arquivo.\n\ndados &lt;- read_delim(\"../dados/dados_com_outliers_e_faltantes.csv\", delim = \";\")\n\ndados |&gt;\n  mutate(ordem = row_number()) |&gt;\n  ggplot(aes(x = Pontuacao, y = ordem, colour = Grupo)) +\n  geom_point() +\n  scale_colour_manual(values = c(\"#1c6e8c\", \"#96661f\")) +\n  labs(x = \"Valor observado\", y = \"Ordem no arquivo\") +\n  theme_minimal(base_size = 15)"
   },
   {
     "objectID": "slides/e01.html#outlier-não-é-erro",
@@ -2300,7 +2300,7 @@
     "href": "slides/e01.html#passo-2-homogeneidade-de-variância",
     "title": "EDA, reprodutibilidade e literacia em IA",
     "section": "Passo 2 — Homogeneidade de variância",
-    "text": "Passo 2 — Homogeneidade de variância\n\nrikz &lt;- read.table(\"../dados/RIKZ.txt\", header = TRUE, row.names = 1) |&gt;\n  mutate(Beach = factor(Beach))\n\nggplot(rikz, aes(Beach, Richness)) +\n  geom_boxplot(fill = \"#1c6e8c\", alpha = .45, outlier.shape = NA) +\n  geom_jitter(width = .12, colour = \"#144f64\", size = 1.7) +\n  theme_minimal(base_size = 15) +\n  labs(x = \"Praia\", y = \"Riqueza de espécies\")"
+    "text": "Passo 2 — Homogeneidade de variância\n\nrikz &lt;- read.table(\"../dados/RIKZ.txt\", header = TRUE, row.names = 1) |&gt;\n  mutate(Beach = factor(Beach))\n\nggplot(rikz, aes(Beach, Richness)) +\n  geom_boxplot(fill = \"#1c6e8c\", alpha = .45, outlier.shape = NA) +\n  geom_jitter(width = .12, colour = \"#144f64\", size = 1.7) +\n  theme_minimal(base_size = 15) +\n  labs(x = \"Praia\", y = \"Riqueza de espécies\")\n\n\n\n\n\n\n\n\nO desvio-padrão vai de 1,22 na praia 1 a 8,53 na praia 5, com cinco amostras em cada. O modelo linear supõe que ele seja constante. Aqui a heterogeneidade vem do agrupamento: é o Encontro 7."
   },
   {
     "objectID": "slides/e01.html#passo-2-quanto-difere",
@@ -2356,7 +2356,7 @@
     "href": "slides/e01.html#o-problema-concreto",
     "title": "EDA, reprodutibilidade e literacia em IA",
     "section": "O problema concreto",
-    "text": "O problema concreto\nVocê submete. Volta em 14 meses com “refaça a Figura 3 excluindo os juvenis”.\nE então: em qual das sete pastas está o script que gerou a Figura 3? Que versão dos dados ela usou? Por que o número na tabela não bate com o do texto?\n\nReprodutibilidade é, antes de tudo, um favor que você faz a si mesmo.\n\n\n\nYour best collaborator is yourself six months from now, and your past self doesn’t answer emails."
+    "text": "O problema concreto\nVocê submete. Volta em 14 meses com “refaça a Figura 3 excluindo os juvenis”. Em qual das sete pastas está o script? Que versão dos dados ele usou?\n\nDear past-Hadley: PLEASE COMMENT YOUR CODE BETTER. Love present-Hadley.\n— Hadley Wickham (@hadleywickham, 7 de abril de 2016)\n\n\nComente o porquê, não o quê. # filtra juvenis é redundante com o código; # juvenis fora: o protocolo de campo mudou em 2019 e a medida não é comparável é o que o seu eu de 2028 precisa."
   },
   {
     "objectID": "slides/e01.html#o-mesmo-problema-em-2016",
@@ -2370,7 +2370,7 @@
     "href": "slides/e01.html#um-projeto-um-diretório",
     "title": "EDA, reprodutibilidade e literacia em IA",
     "section": "Um projeto, um diretório",
-    "text": "Um projeto, um diretório\nmeu-projeto/\n├── meu-projeto.Rproj\n├── dados/\n│   ├── brutos/          # nunca editados, nunca sobrescritos\n│   └── processados/\n├── scripts/\n├── figuras/\n└── relatorio.qmd\nRegra que resolve metade dos problemas: dados brutos são somente-leitura. Toda limpeza acontece em código."
+    "text": "Um projeto, um diretório\n\n\nmeu-projeto/\n├── meu-projeto.Rproj\n├── dados/\n│   ├── brutos/          # nunca editados, nunca sobrescritos\n│   └── processados/\n├── scripts/\n├── figuras/\n└── relatorio.qmd\n\n\n# Nunca:\nread.csv(\"/Users/diogo/Documents/projeto-final-v3/dados.csv\")\n\n# Sempre:\nlibrary(here)\nread_csv(here(\"dados\", \"brutos\", \"anuros.csv\"))\n\n\nDados brutos são somente-leitura: toda limpeza acontece em código. E here() resolve o caminho a partir da raiz do projeto, então o script roda na sua máquina e na do orientando.\n\nA raiz é o primeiro diretório acima com um .Rproj ou uma pasta .git. Se here::here() apontar para um lugar estranho, declare-a à mão com here::i_am(\"scripts/analise.R\")."
   },
   {
     "objectID": "slides/e01.html#caminhos",
@@ -2454,7 +2454,7 @@
     "href": "slides/e01.html#as-três-normas-que-valem-para-vocês",
     "title": "EDA, reprodutibilidade e literacia em IA",
     "section": "As três normas que valem para vocês",
-    "text": "As três normas que valem para vocês\n\n\n\nNorma\nO que exige\n\n\n\n\nCOPE, Authorship and AI tools\nIA não pode ser autora — não tem como assumir responsabilidade pelo trabalho; o uso deve ser inteiramente transparente\n\n\nCNPq, Portaria nº 2.664, de 6 de março de 2026\nDeclarar qualquer uso de IA generativa, em qualquer fase da pesquisa, especificando ferramenta e finalidade; autores integralmente responsáveis, inclusive por plágio ou imprecisão da ferramenta; uso em pareceres não é recomendado\n\n\nAIdIT (Drobniak et al. 2026)\nO formato da declaração: ferramenta e versão, cada uso mapeado à etapa do ciclo de pesquisa, e como a saída foi verificada\n\n\n\n\nA Portaria do CNPq é a que tem consequência administrativa para bolsista. As três dizem a mesma coisa em graus diferentes: declare o que usou, e responda pelo que saiu."
+    "text": "As três normas que valem para vocês\n\n\n\nNorma\nO que exige\n\n\n\n\nCOPE, Authorship and AI tools\nIA não pode ser autora — não tem como assumir responsabilidade pelo trabalho; o uso deve ser inteiramente transparente\n\n\nCNPq, Portaria nº 2.664, de 6 de março de 2026\nDeclarar qualquer uso de IA generativa, em qualquer fase da pesquisa, especificando ferramenta e finalidade; autores integralmente responsáveis, inclusive por plágio ou imprecisão da ferramenta; uso em pareceres não é recomendado\n\n\nAIdIT (Drobniak et al. 2026)\nO formato da declaração: ferramenta e versão, cada uso mapeado à etapa do ciclo de pesquisa, e como a saída foi verificada\n\n\n\n\nAs três dizem a mesma coisa em graus diferentes: declare o que usou, e responda pelo que saiu. A do CNPq tem consequência administrativa para bolsista. Vale igual no trabalho final desta disciplina."
   },
   {
     "objectID": "slides/e01.html#a-frase-para-levar",
@@ -2482,7 +2482,7 @@
     "href": "slides/e01.html#hoje-à-tarde",
     "title": "EDA, reprodutibilidade e literacia em IA",
     "section": "Hoje à tarde",
-    "text": "Hoje à tarde\nLeitura: Gelman, Hill & Vehtari (2020), Regression and Other Stories, caps. 1 (Introduction) e 2 (Data and measurement) — dá para ler no intervalo do almoço.\nExercício: rodem o protocolo de oito passos nos seus dados e escrevam meia página sobre o que encontraram. Vamos usar isso nas práticas da semana inteira, então não deixem para depois.\nDaqui a pouco: teste t, correlação e regressão deixam de ser três coisas."
+    "text": "Hoje à tarde\nLeitura: Gelman, Hill & Vehtari (2020), Regression and Other Stories, caps. 1 (Introduction) e 2 (Data and measurement) — dá para ler no intervalo do almoço.\nExercício: rodem o protocolo de oito passos nos seus dados e escrevam meia página sobre o que encontraram. Vamos usar isso nas práticas da semana inteira, então não deixem para depois.\nDaqui a pouco: teste t, correlação e regressão deixam de ser três"
   },
   {
     "objectID": "slides/e01.html#referências",
@@ -3700,14 +3700,14 @@
     "href": "slides/e01.html#o-que-a-coluna-tot.n-conta",
     "title": "EDA, reprodutibilidade e literacia em IA",
     "section": "O que a coluna TOT.N conta",
-    "text": "O que a coluna TOT.N conta\nCarcaças de anfíbio duram de um a três dias na pista, e outros animais as comem. Uma visita a cada 15 dias perde boa parte delas — os próprios autores avisam que a contagem é enviesada para baixo.\n\nA resposta não é “quantos anfíbios morreram”, é “quantos anfíbios mortos foram encontrados numa visita a cada 15 dias”. Toda a interpretação do modelo vive dentro dessa frase."
+    "text": "O que a coluna TOT.N conta\nCarcaças de anfíbio duram de um a três dias na pista, e outros animais as comem. Uma visita a cada 15 dias perde boa parte delas — os próprios autores avisam que a contagem é enviesada para baixo.\n\nA resposta não é “quantos anfíbios morreram”, é “quantos anfíbios mortos foram encontrados numa visita a cada 15 dias”. Toda a interpretação do modelo vive dentro dessa frase.\n\nUma regressão linear comum serve para uma contagem dessas? Guardem a resposta."
   },
   {
     "objectID": "slides/e01.html#passos-3-e-4-distribuição-e-zeros",
     "href": "slides/e01.html#passos-3-e-4-distribuição-e-zeros",
     "title": "EDA, reprodutibilidade e literacia em IA",
     "section": "Passos 3 e 4 — Distribuição e zeros",
-    "text": "Passos 3 e 4 — Distribuição e zeros\n\nggplot(RK, aes(TOT.N)) +\n  geom_bar(fill = \"#1c6e8c\") +\n  labs(x = \"Anfíbios mortos\", y = \"Nº de sítios\") +\n  theme_minimal(base_size = 15)\n\n\n\n\n\n\n\n\nContagem, assimétrica à direita, de 2 a 104 em 52 sítios. Média 25,9 e variância 589,3 — a variância é 22,7 vezes a média. Para uma Poisson elas seriam iguais; já dá para saber, aqui, que ela não vai servir (Encontro 6). Zeros, nenhum — mas quantos zeros são “demais” depende da distribuição assumida, não dos dados.\n\nAtenção: o modelo linear não assume que a resposta é normal. Assume que o resíduo é. Voltaremos a isso no Encontro 2 — é um dos mal-entendidos mais caros da estatística aplicada."
+    "text": "Passos 3 e 4 — Distribuição e zeros\n\nggplot(RK, aes(TOT.N)) +\n  geom_bar(fill = \"#1c6e8c\") +\n  labs(x = \"Anfíbios mortos\", y = \"Nº de sítios\") +\n  theme_minimal(base_size = 15)\n\n\n\n\n\n\n\n\nContagem, assimétrica à direita, de 2 a 104 em 52 sítios. Média 25,9 e variância 589,3 — a variância é 22,7 vezes a média. Para uma Poisson elas seriam iguais; já dá para saber, aqui, que ela não vai servir (Encontro 6). Zeros, nenhum — mas quantos zeros são “demais” depende da distribuição assumida, não dos dados.\n\nAtenção: o modelo linear não assume que a resposta é normal. Assume que o resíduo é. Voltaremos a isso no Encontro 2 — é um dos mal-entendidos mais caros da estatística aplicada. Não escolha o modelo por um Shapiro–Wilk na resposta."
   },
   {
     "objectID": "slides/e02.html#do-teste-t-ao-coeficiente",
@@ -3785,5 +3785,33 @@
     "title": "GLM II: diagnóstico, sobredispersão, zeros inflados e ordinais",
     "section": "O problema desta manhã",
     "text": "O problema desta manhã\n\n\ndeviance       gl    razao \n  390.90    50.00     7.82 \n\n\n\nA Poisson assume variância = média. Aqui a variância é quase 8 vezes maior do que o modelo supõe. Todo erro-padrão do modelo está subestimado, e todo valor de p está otimista.\n\nEsta tarde: como detectar, o que causa, e o que fazer."
+  },
+  {
+    "objectID": "slides/e01.html#quatro-princípios-para-o-curso-inteiro",
+    "href": "slides/e01.html#quatro-princípios-para-o-curso-inteiro",
+    "title": "EDA, reprodutibilidade e literacia em IA",
+    "section": "Quatro princípios para o curso inteiro",
+    "text": "Quatro princípios para o curso inteiro\n\n\n\n\n\n\n\n\nPrincípio\nO que ele pede\nOnde aparece\n\n\n\n\nPergunta focada\numa pergunta que se responde com um parâmetro\nhoje, bloco 3\n\n\nModelar a dependência\nobservações do mesmo transecto, poça ou indivíduo não são independentes; ignorar isso inflaciona a confiança no efeito\nE7\n\n\nTamanhos de efeito\nnão só “distingo de zero?”, mas quanto, em que direção e com que incerteza\nE5\n\n\nReprodutibilidade\ncódigo, dados e ambiente que rodam do zero em outra máquina\nhoje, bloco 5\n\n\n\n\nPopovic, G. et al. 2024. Methods in Ecology and Evolution 15:266–281."
+  },
+  {
+    "objectID": "slides/e01.html#pergunta-focada",
+    "href": "slides/e01.html#pergunta-focada",
+    "title": "EDA, reprodutibilidade e literacia em IA",
+    "section": "Pergunta focada",
+    "text": "Pergunta focada\nUma pergunta que a análise pode responder com um parâmetro.\n\n\n\n\n\n\n\nEm vez de\nEscreva\n\n\n\n\n“investigar a relação entre urbanização e anuros”\n“qual a mudança esperada na riqueza de anuros por 10 % de aumento em área impermeabilizada?”\n\n\n“verificar se há efeito do tratamento”\n“qual a diferença média de massa entre tratamento e controle, e com que incerteza?”\n\n\n\n\nA segunda coluna já determina o modelo. A primeira permite justificar qualquer coisa depois."
+  },
+  {
+    "objectID": "slides/e01.html#onde-ajudam-onde-fazem-mal",
+    "href": "slides/e01.html#onde-ajudam-onde-fazem-mal",
+    "title": "EDA, reprodutibilidade e literacia em IA",
+    "section": "Onde ajudam, onde fazem mal",
+    "text": "Onde ajudam, onde fazem mal\n\n\nAjudam\n\nexplicar código herdado e comentar o seu, antigo;\ntraduzir: Python para R, nlme para glmmTMB;\ndepurar erros crípticos, como os do lme4;\nsugerir testes para as suas funções.\n\n\nFazem mal\n\ninterpretação estatística: inventam, com toda a segurança;\nmétodos raros (Hmsc, mvabund, gllvm): alta taxa de alucinação;\nmatemática: confundem log-odds com odds;\nreprodutibilidade: mesmo prompt, resposta diferente.\n\n\n\nTerceirize o código. Nunca terceirize o pensamento estatístico."
+  },
+  {
+    "objectID": "encontros/e01-eda-reprodutibilidade/index.html#para-além-dos-slides",
+    "href": "encontros/e01-eda-reprodutibilidade/index.html#para-além-dos-slides",
+    "title": "E1 — EDA, reprodutibilidade e literacia em IA",
+    "section": "Para além dos slides",
+    "text": "Para além dos slides\nOnde cada etapa do PPDAC aparece no curso\n\n\n\n\n\n\n\n\nEtapa\nA pergunta que ela responde\nOnde aparece\n\n\n\n\nProblema\no que eu quero saber, em termos mensuráveis?\nE1, e no item 1 do trabalho final\n\n\nPlano\nque dados respondem isso, e como coletá-los?\nE1 (pré-registro); E7 (delineamento e dependência)\n\n\nDados\no que eu de fato tenho, e em que estado?\nE1 (EDA em oito passos)\n\n\nAnálise\nque modelo corresponde a esses dados e a essa pergunta?\nE2 a E9\n\n\nConclusão\no que posso afirmar, e com que incerteza?\nE5 (escala da resposta), E9 (seleção)\n\n\n\nFAIR: como depositar dados e código\n\nFindable — com identificador persistente (DOI);\nAccessible — em repositório público (Zenodo, Dryad, OSF);\nInteroperable — em formato aberto (.csv, não .xlsx com macro);\nReusable — com licença e dicionário de variáveis."
   }
 ]

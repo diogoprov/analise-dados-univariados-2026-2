@@ -1,6 +1,6 @@
 ---
 title: "O modelo linear como arcabouço unificador"
-subtitle: "Encontro 2 · Análise de Dados Univariados · PPGBA/UFMS"
+subtitle: "Encontro 2 · Modelos Lineares Generalizados · PPGBA/UFMS"
 author: "Diogo B. Provete"
 date: 2026-09-21
 date-format: "D [de] MMMM [de] YYYY"
@@ -13,7 +13,7 @@ format:
     auto-stretch: false
     preview-links: auto
     history: false
-    footer: "Análise de Dados Univariados · PPGBA/UFMS · 2026/2"
+    footer: "Modelos Lineares Generalizados · PPGBA/UFMS · 2026/2"
     code-overflow: wrap
     fig-align: center
     width: 1250
@@ -99,8 +99,6 @@ uma matriz de delineamento específica.
 7. Codificação de fatores: `contr.treatment` e `contr.sum`
 8. A mesma regressão em `brms`
 9. Colinearidade e diagnóstico de resíduos
-
----
 
 # 1. Anatomia {.secao}
 
@@ -327,8 +325,6 @@ misto do Encontro 7 escreve os blocos a partir do delineamento; o
 `glmmTMB` com `propto()` põe ali a matriz da filogenia; o GLS com
 estrutura de correlação põe a do espaço ou a do tempo.
 
----
-
 # 2. Simular para entender {.secao}
 
 ---
@@ -398,8 +394,6 @@ fórmula decorada, mas uma quantidade que você pode ver.
 Vamos usar este mesmo truque no Encontro 4 (distribuições), no 6 (excesso
 de zeros) e no 7 (efeitos aleatórios).
 :::
-
----
 
 # 3. Teste t é `lm()` {.secao}
 
@@ -592,8 +586,6 @@ Detalhamento em [Lindeløv, *Common statistical tests are linear
 models*](https://lindeloev.github.io/tests-as-linear/).
 :::
 
----
-
 # 4. Correlação e regressão {.secao}
 
 ---
@@ -663,15 +655,11 @@ não volta mais: ela é o ponto de partida, não uma ferramenta de análise
 que a gente vá usar.
 :::
 
----
-
 # Intervalo {.secao}
 
 15 minutos.
 
 Na volta: interpretar coeficientes — comparação, não efeito.
-
----
 
 # 5. Interpretar coeficientes {.secao}
 
@@ -827,8 +815,6 @@ Ignorando a espécie (linha tracejada), a relação é negativa. Dentro de
 cada espécie, é positiva. **A estrutura do modelo decide o sinal do
 resultado.**
 
----
-
 # 6. Codificação de fatores {.secao}
 
 ---
@@ -892,8 +878,6 @@ Trocando a referência, todos os coeficientes mudam. O modelo é o mesmo.
 **Escolha a referência que torna a tabela interpretável** — o controle, a
 condição basal, a espécie focal.
 
----
-
 # 7. A mesma regressão, em `brms` {.secao}
 
 ---
@@ -942,8 +926,6 @@ brms::brm    (massa ~ svl + (1 | poca), family = Gamma, data = d)     # bayesian
 cinco linhas acima é quase zero.
 :::
 
----
-
 # 8. Colinearidade {.secao}
 
 ---
@@ -991,8 +973,6 @@ decisão é **biológica**, não mecânica:
 Use a saída, não a exclusão automática da função: baixar o `th` até
 alguma coisa cair é escolher preditora pelo resultado.
 :::
-
----
 
 # 9. Diagnóstico {.secao}
 
@@ -1080,8 +1060,6 @@ Uma observação influente não deve ser removida por ser influente. Deve
 ser **investigada**; e o resultado do modelo com e sem ela deve ser
 relatado.
 :::
-
----
 
 # Fechamento {.secao}
 

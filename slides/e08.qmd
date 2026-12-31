@@ -1,6 +1,6 @@
 ---
 title: "GLMM II: `lme4`, `glmmTMB` e a ponte bayesiana"
-subtitle: "Encontro 8 · Análise de Dados Univariados · PPGBA/UFMS"
+subtitle: "Encontro 8 · Modelos Lineares Generalizados · PPGBA/UFMS"
 author: "Diogo B. Provete"
 date: 2026-09-24
 date-format: "D [de] MMMM [de] YYYY"
@@ -13,7 +13,7 @@ format:
     auto-stretch: false
     preview-links: auto
     history: false
-    footer: "Análise de Dados Univariados · PPGBA/UFMS · 2026/2"
+    footer: "Modelos Lineares Generalizados · PPGBA/UFMS · 2026/2"
     code-overflow: wrap
     fig-align: center
     width: 1250
@@ -69,8 +69,6 @@ pacote, convergência, diagnóstico, relato.
 A fórmula não muda. É esse o ponto: vocês já sabem escrever o modelo
 bayesiano.
 :::
-
----
 
 # Bloco 1 — GLMM frequentista {.secao}
 
@@ -281,15 +279,11 @@ justamente a frase acima — o que o efeito aleatório significa no
 delineamento — e é a que o revisor procura.
 :::
 
----
-
 # Intervalo {.secao}
 
 15 minutos.
 
 Na volta: a ponte bayesiana — o mesmo modelo em `brms`.
-
----
 
 # Bloco 2 — A ponte bayesiana {.secao}
 
@@ -682,8 +676,6 @@ aparecer:
 +----------------------------------+----------------------------------------------+
 | `AIC()`                          | `loo()` — Encontro 9                         |
 +----------------------------------+----------------------------------------------+
-
----
 
 # Fechamento {.secao}
 

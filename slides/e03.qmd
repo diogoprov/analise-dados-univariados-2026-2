@@ -1,6 +1,6 @@
 ---
 title: "ANOVA, ANCOVA e interações como modelos lineares"
-subtitle: "Encontro 3 · Análise de Dados Univariados · PPGBA/UFMS"
+subtitle: "Encontro 3 · Modelos Lineares Generalizados · PPGBA/UFMS"
 author: "Diogo B. Provete"
 date: 2026-09-22
 date-format: "D [de] MMMM [de] YYYY"
@@ -13,7 +13,7 @@ format:
     auto-stretch: false
     preview-links: auto
     history: false
-    footer: "Análise de Dados Univariados · PPGBA/UFMS · 2026/2"
+    footer: "Modelos Lineares Generalizados · PPGBA/UFMS · 2026/2"
     code-overflow: wrap
     fig-align: center
     width: 1250
@@ -103,8 +103,6 @@ Em grupos, 10 minutos:
 2. o que "de forma diferente" significa exatamente — mesma média? mesma
    relação com o tamanho do corpo?
 3. o que pode dar errado?
-
----
 
 # 1. ANOVA de um fator {.secao}
 
@@ -232,8 +230,6 @@ correspondente. Mas a escolha de qual descartar passa a ser dele, e não
 sua — e é por isso que existe a ideia de nível de referência.
 :::
 
----
-
 # 2. De onde vem a tabela {.secao}
 
 ---
@@ -291,8 +287,6 @@ tibble(grupos = 2:8, comparacoes = choose(2:8, 2),
 A ANOVA faz **um** teste. Quando ele indica diferença, aí sim vamos às
 comparações específicas — planejadas de preferência, e com correção.
 :::
-
----
 
 # 3. Dois fatores e interação {.secao}
 
@@ -442,15 +436,11 @@ pode dar respostas opostas sobre dependência de contexto conforme a
 métrica escolhida.
 :::
 
----
-
 # Intervalo {.secao}
 
 15 minutos.
 
 Na volta: ANCOVA, e por que homogeneidade de inclinações é a ausência de uma interação.
-
----
 
 # 4. ANCOVA {.secao}
 
@@ -519,8 +509,6 @@ de tamanho médio**, que é a comparação que interessa.
 
 Com interação no modelo, **sempre centre a covariável** antes de
 interpretar efeitos principais.
-
----
 
 # 5. Somas de quadrados {.secao}
 
@@ -592,8 +580,6 @@ mais comuns em artigos de ecologia.
 
 **Sempre relate qual tipo usou.** Sem isso, a tabela não é reproduzível.
 
----
-
 # 6. Comparações {.secao}
 
 ---
@@ -650,8 +636,6 @@ Nenhuma correção conserta o problema de ter decidido as comparações
 depois de ver os dados. Isso é conteúdo do Encontro 1.
 :::
 
----
-
 # 7. Como relatar {.secao}
 
 ---
@@ -682,8 +666,6 @@ Relate sempre: a estimativa da diferença, com unidade e intervalo.
 ```{r}
 confint(pairs(emmeans(m_int, ~ sex | species)))[, c(1, 2, 3, 6, 7)]
 ```
-
----
 
 # Fechamento {.secao}
 

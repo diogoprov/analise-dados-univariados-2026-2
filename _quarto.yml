@@ -9,7 +9,7 @@ project:
     - "!slides/_template.qmd"
 
 website:
-  title: "Análise de Dados Univariados"
+  title: "Modelos Lineares Generalizados"
   description: "Modelos lineares, GLM, GLMM, seleção de modelos e introdução bayesiana para pós-graduação em ecologia. PPGBA/UFMS, 2026/2."
   site-url: "https://provetelab.org/analise-dados-univariados-2026-2/"
   open-graph: true
@@ -19,7 +19,7 @@ website:
     background: light
     pinned: true
     collapse-below: lg
-    title: "Análise de Dados Univariados"
+    title: "Modelos Lineares Generalizados"
     left:
       - href: index.qmd
         text: Início
