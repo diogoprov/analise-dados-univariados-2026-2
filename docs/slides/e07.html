@@ -10,7 +10,7 @@
   <meta name="generator" content="quarto-1.8.26">
 
   <meta name="author" content="Diogo B. Provete">
-  <title>Análise de Dados Univariados – GLMM I: por que efeitos aleatórios</title>
+  <title>Modelos Lineares Generalizados – GLMM I: por que efeitos aleatórios</title>
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, minimal-ui">
@@ -187,9 +187,9 @@
       margin-right: 0; 
     }
   </style>
-<meta property="og:title" content="GLMM I: por que efeitos aleatórios – Análise de Dados Univariados">
-<meta property="og:description" content="Encontro 7 · Análise de Dados Univariados · PPGBA/UFMS">
-<meta property="og:site_name" content="Análise de Dados Univariados">
+<meta property="og:title" content="GLMM I: por que efeitos aleatórios – Modelos Lineares Generalizados">
+<meta property="og:description" content="Encontro 7 · Modelos Lineares Generalizados · PPGBA/UFMS">
+<meta property="og:site_name" content="Modelos Lineares Generalizados">
 </head>
 <body class="quarto-light">
   <div class="reveal">
@@ -197,7 +197,7 @@
 
 <section id="title-slide" class="quarto-title-block center">
   <h1 class="title">GLMM I: por que efeitos aleatórios</h1>
-  <p class="subtitle">Encontro 7 · Análise de Dados Univariados · PPGBA/UFMS</p>
+  <p class="subtitle">Encontro 7 · Modelos Lineares Generalizados · PPGBA/UFMS</p>
 
 <div class="quarto-title-authors">
 <div class="quarto-title-author">
@@ -255,9 +255,6 @@ Diogo B. Provete
 </div>
 </div>
 <p><strong>Em grupos:</strong> qual o <em>n</em> desta análise — 45 ou 9? E que diferença isso faz?</p>
-</section>
-<section class="slide level2">
-
 </section>
 <section>
 <section id="pseudorreplicação" class="title-slide slide level1 secao center">
@@ -336,9 +333,7 @@ Diogo B. Provete
 </div>
 <p>Agregar resolve a pseudorreplicação — e destrói a variação <strong>dentro</strong> das praias, que é justamente onde o NAP varia mais.</p>
 </section>
-<section class="slide level2">
-
-</section></section>
+</section>
 <section>
 <section id="o-que-é-um-efeito-aleatório" class="title-slide slide level1 secao center">
 <h1>2. O que é um efeito aleatório</h1>
@@ -457,18 +452,12 @@ b_j \sim \mathcal{N}(0, \sigma^2_{\text{praia}}),
 <p>Figura 2 de Gomes, D.G.E. 2022. <a href="https://doi.org/10.7717/peerj.12794">Should I use fixed effects or random effects when I have fewer than five levels of a grouping factor in a mixed-effects model?</a> <em>PeerJ</em> 10:e12794, sob CC BY 4.0. O próprio autor fecha pedindo mais simulações antes de generalizar.</p>
 </div>
 </section>
-<section class="slide level2">
-
-</section></section>
-<section>
+</section>
 <section id="intervalo" class="title-slide slide level1 secao center">
 <h1>Intervalo</h1>
 <p>15 minutos.</p>
 <p>Na volta: intercepto e inclinação aleatórios.</p>
 </section>
-<section class="slide level2">
-
-</section></section>
 <section>
 <section id="intercepto-e-inclinação" class="title-slide slide level1 secao center">
 <h1>3. Intercepto e inclinação</h1>
@@ -559,9 +548,7 @@ b_j \sim \mathcal{N}(0, \sigma^2_{\text{praia}}),
 <p>O RIKZ é balanceado — 5 amostras em cada uma das 9 praias —, então aqui o encolhimento depende de quão ruidosa e quão longe da média é cada estimativa isolada. Num delineamento desbalanceado, as praias com menos amostras encolheriam mais.</p>
 <p>É o mesmo princípio da regularização bayesiana — e, de fato, um efeito aleatório <strong>é</strong> uma prior sobre os níveis do fator. Voltamos a isso à tarde.</p>
 </section>
-<section class="slide level2">
-
-</section></section>
+</section>
 <section>
 <section id="graus-de-liberdade" class="title-slide slide level1 secao center">
 <h1>4. Graus de liberdade</h1>
@@ -693,9 +680,7 @@ NAP         |      -0.51 | [-0.71, -0.31]</code></pre>
 <p>Comparar efeitos fixos com REML é um erro silencioso — o <code>anova.merMod</code> reajusta com ML automaticamente e avisa, mas o AIC calculado à mão, não.</p>
 </div>
 </section>
-<section class="slide level2">
-
-</section></section>
+</section>
 <section>
 <section id="fechamento" class="title-slide slide level1 secao center">
 <h1>Fechamento</h1>
@@ -745,7 +730,7 @@ NAP         |      -0.51 | [-0.71, -0.31]</code></pre>
     </div>
   <div class="quarto-auto-generated-content" style="display: none;">
 <div class="footer footer-default">
-<p>Análise de Dados Univariados · PPGBA/UFMS · 2026/2</p>
+<p>Modelos Lineares Generalizados · PPGBA/UFMS · 2026/2</p>
 </div>
 </div></div>
 

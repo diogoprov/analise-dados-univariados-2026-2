@@ -1,6 +1,6 @@
 ---
 title: "Programa da disciplina"
-subtitle: "Análise de Dados Univariados — PPGBA/UFMS, 2026/2"
+subtitle: "Modelos Lineares Generalizados — PPGBA/UFMS, 2026/2"
 toc: true
 toc-depth: 2
 ---

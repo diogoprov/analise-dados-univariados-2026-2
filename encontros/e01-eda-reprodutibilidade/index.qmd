@@ -1,7 +1,7 @@
 ---
 title: "E1 — EDA, reprodutibilidade e literacia em IA"
 order: 1
-description: "Ciclo PPDAC e raciocínio estatístico. Análise exploratória segundo Zuur & Ieno (2016). Fluxo Quarto + git. Pergunta focada, PICO e pré-registro. Uso responsável de LLMs em estatística."
+description: "Ciclo PPDAC e raciocínio estatístico. Análise exploratória segundo Zuur, Ieno & Elphick (2010). Fluxo Quarto + git. Pergunta focada, HARKing e pré-registro. Uso responsável de LLMs em estatística."
 ---
 
 ::: {.aula-meta}
@@ -20,19 +20,39 @@ outra pessoa — inclusive você daqui a dois anos — consiga refazer.
 
 1. **Productive failure de abertura** (20 min) — uma pergunta, um conjunto
    de dados, nenhuma instrução.
-2. **O ciclo PPDAC** (20 min) — Problema, Plano, Dados, Análise,
-   Conclusão: onde cada parte do curso se encaixa.
-3. **Os quatro princípios** de Popovic et al. (2024) como moldura do curso
-   (20 min).
-4. **Pergunta focada, PICO e pré-registro** (30 min) — HARKing, p-hacking,
-   a distinção entre análise confirmatória e exploratória, e o custo real
-   de mudar a hipótese depois de ver os dados.
-5. **EDA segundo Zuur & Ieno (2016)** (75 min) — o protocolo em oito passos, com
-   dados problemáticos de verdade.
-6. **Fluxo reprodutível** (30 min) — projeto do RStudio, `here`, Quarto, git,
-   princípios FAIR.
-7. **Uso saudável de LLMs em estatística** (30 min) — onde ajudam, onde
+2. **O ciclo PPDAC e os quatro princípios** de Popovic et al. (2024)
+   (20 min) — a moldura do curso.
+3. **Pergunta focada, HARKing e pré-registro** (35 min) — p-hacking, a
+   distinção entre análise confirmatória e exploratória, e o custo de mudar
+   a hipótese depois de ver os dados.
+4. **EDA segundo Zuur, Ieno & Elphick (2010)** (75 min) — o protocolo em
+   oito passos, com dados problemáticos de verdade.
+5. **Fluxo reprodutível** (25 min) — projeto do RStudio, `here`, Quarto e
+   git.
+6. **Uso saudável de LLMs em estatística** (20 min) — onde ajudam, onde
    fazem mal, como declarar.
+
+Somam-se 10 min de abertura, 15 min de intervalo e 20 min de fechamento,
+com folga para perguntas.
+
+## Para além dos slides
+
+**Onde cada etapa do PPDAC aparece no curso**
+
+| Etapa | A pergunta que ela responde | Onde aparece |
+|---|---|---|
+| **Problema** | o que eu quero saber, em termos mensuráveis? | E1, e no item 1 do trabalho final |
+| **Plano** | que dados respondem isso, e como coletá-los? | E1 (pré-registro); E7 (delineamento e dependência) |
+| **Dados** | o que eu de fato tenho, e em que estado? | E1 (EDA em oito passos) |
+| **Análise** | que modelo corresponde a esses dados e a essa pergunta? | E2 a E9 |
+| **Conclusão** | o que posso afirmar, e com que incerteza? | E5 (escala da resposta), E9 (seleção) |
+
+**FAIR: como depositar dados e código**
+
+- **F**indable — com identificador persistente (DOI);
+- **A**ccessible — em repositório público (Zenodo, Dryad, OSF);
+- **I**nteroperable — em formato aberto (`.csv`, não `.xlsx` com macro);
+- **R**eusable — com licença e dicionário de variáveis.
 
 ## Dados
 
@@ -73,12 +93,12 @@ outra pessoa — inclusive você daqui a dois anos — consiga refazer.
 **Obrigatória**
 
 - Popovic, G. et al. 2024. [Four principles for improved statistical ecology](https://doi.org/10.1111/2041-210X.14270). *Methods in Ecology and Evolution* 15:266–281.
-- Zuur, A.F.; Ieno, E.N. & Elphick, C.S. 2010. [A protocol for data exploration to avoid common statistical problems](https://doi.org/10.1111/j.2041-210X.2009.00001.x). *Methods in Ecology and Evolution* 1:3–14. — o protocolo de oito passos que estrutura a tarde de hoje.
+- Zuur, A.F.; Ieno, E.N. & Elphick, C.S. 2010. [A protocol for data exploration to avoid common statistical problems](https://doi.org/10.1111/j.2041-210X.2009.00001.x). *Methods in Ecology and Evolution* 1:3–14. — o protocolo de oito passos que estrutura a segunda metade da manhã.
 - Zuur, A.F. & Ieno, E.N. 2016. [A protocol for conducting and presenting results of regression-type analyses](https://doi.org/10.1111/2041-210X.12577). *Methods in Ecology and Evolution* 7:636–645. — a continuação, do outro lado da análise: como conduzir e como relatar.
 
 **Complementar**
 
-- Anscombe, F.J. 1973. [Graphs in statistical analysis](https://doi.org/10.1080/00031305.1973.10478966). *The American Statistician* 27:17–21. — o quarteto que abre a aula.
+- Anscombe, F.J. 1973. [Graphs in statistical analysis](https://doi.org/10.1080/00031305.1973.10478966). *The American Statistician* 27:17–21. — o quarteto que abre a exploração de dados.
 - Drobniak, S.M. et al. 2026. [AIdIT: AI disclosure for Improved Transparency](https://doi.org/10.1186/s41073-026-00230-1). *Research Integrity and Peer Review*. — a declaração de uso de IA que adotamos no trabalho final.
 - Cooper, N. et al. 2024. [Harnessing large language models for coding, teaching and inclusion to empower research in ecology and evolution](https://doi.org/10.1111/2041-210X.14325). *Methods in Ecology and Evolution* 15:1757–1763.
 - Kay, M. et al. 2026. [A century of inertia in quantitative ecology education](https://doi.org/10.1111/2041-210X.70405). *Methods in Ecology and Evolution*.

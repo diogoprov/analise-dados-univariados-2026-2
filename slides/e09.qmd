@@ -1,6 +1,6 @@
 ---
 title: "Teoria da informação e seleção de modelos"
-subtitle: "Encontro 9 · Análise de Dados Univariados · PPGBA/UFMS"
+subtitle: "Encontro 9 · Modelos Lineares Generalizados · PPGBA/UFMS"
 author: "Diogo B. Provete"
 date: 2026-09-25
 date-format: "D [de] MMMM [de] YYYY"
@@ -13,7 +13,7 @@ format:
     auto-stretch: false
     preview-links: auto
     history: false
-    footer: "Análise de Dados Univariados · PPGBA/UFMS · 2026/2"
+    footer: "Modelos Lineares Generalizados · PPGBA/UFMS · 2026/2"
     code-overflow: wrap
     fig-align: center
     width: 1250
@@ -99,8 +99,6 @@ no modelo final? Escrevam o procedimento, passo a passo.
 
 Guardem o que escreveram. Vamos voltar a ele no fim da manhã.
 
----
-
 # 1. De testar a comparar {.secao}
 
 ---
@@ -160,8 +158,6 @@ desenhar o teste que **exclui** pelo menos uma, repetir --- e argumentou
 que os campos que avançam rápido são os que fazem isso. **Akaike (1974)**
 deu a ela uma métrica, que é o que veremos hoje.
 :::
-
----
 
 # 2. Divergência de Kullback–Leibler {.secao}
 
@@ -284,15 +280,11 @@ unidades de AICc. O peso de Akaike da Poisson não chega a 0,001.
 - **Não substitui diagnóstico.** Sempre diagnostique o modelo escolhido.
 :::
 
----
-
 # Intervalo {.secao}
 
 15 minutos.
 
 Na volta: AICc, BIC, e quando usar cada um.
-
----
 
 # 3. AICc e BIC {.secao}
 
@@ -347,8 +339,6 @@ processo que gerou a comunidade esteja entre os cinco modelos que você
 escreveu. Por isso o AICc é o padrão da área. Mas o ponto de Aho e
 colegas é que a escolha entre os dois **precede** os dados, e deve ser
 justificada pela pergunta.
-
----
 
 # 4. Pesos de Akaike {.secao}
 
@@ -631,8 +621,6 @@ difíceis de interpretar: o mesmo símbolo $\beta$ significa coisas
 diferentes em modelos diferentes.
 :::
 
----
-
 # 5. O que não fazer {.secao}
 
 ---
@@ -904,8 +892,6 @@ O ajuste por máxima verossimilhança tolera a escala ruim em silêncio; o
 MCMC não. Nesse sentido, o bayesiano é um detector de problemas que já
 estavam lá.
 
----
-
 # Bloco 2 — o fecho bayesiano {.secao}
 
 ---
@@ -1045,8 +1031,6 @@ entre os dois extremos.
 Vocês não precisam escolher uma escola hoje. Precisam saber que existem
 duas, e não misturar o vocabulário das duas na mesma seção de métodos.
 :::
-
----
 
 # Fechamento {.secao}
 

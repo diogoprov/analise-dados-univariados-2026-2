@@ -10,7 +10,7 @@
   <meta name="generator" content="quarto-1.8.26">
 
   <meta name="author" content="Diogo B. Provete">
-  <title>Análise de Dados Univariados – Teoria da informação e seleção de modelos</title>
+  <title>Modelos Lineares Generalizados – Teoria da informação e seleção de modelos</title>
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, minimal-ui">
@@ -187,9 +187,9 @@
       margin-right: 0; 
     }
   </style>
-<meta property="og:title" content="Teoria da informação e seleção de modelos – Análise de Dados Univariados">
-<meta property="og:description" content="Encontro 9 · Análise de Dados Univariados · PPGBA/UFMS">
-<meta property="og:site_name" content="Análise de Dados Univariados">
+<meta property="og:title" content="Teoria da informação e seleção de modelos – Modelos Lineares Generalizados">
+<meta property="og:description" content="Encontro 9 · Modelos Lineares Generalizados · PPGBA/UFMS">
+<meta property="og:site_name" content="Modelos Lineares Generalizados">
 </head>
 <body class="quarto-light">
   <div class="reveal">
@@ -197,7 +197,7 @@
 
 <section id="title-slide" class="quarto-title-block center">
   <h1 class="title">Teoria da informação e seleção de modelos</h1>
-  <p class="subtitle">Encontro 9 · Análise de Dados Univariados · PPGBA/UFMS</p>
+  <p class="subtitle">Encontro 9 · Modelos Lineares Generalizados · PPGBA/UFMS</p>
 
 <div class="quarto-title-authors">
 <div class="quarto-title-author">
@@ -253,9 +253,6 @@ Diogo B. Provete
 </div>
 <p>Guardem o que escreveram. Vamos voltar a ele no fim da manhã.</p>
 </section>
-<section class="slide level2">
-
-</section>
 <section>
 <section id="de-testar-a-comparar" class="title-slide slide level1 secao center">
 <h1>1. De testar a comparar</h1>
@@ -288,9 +285,7 @@ Diogo B. Provete
 <p>A ideia tem três tempos. <strong>Chamberlin (1890)</strong> a propôs como postura, sob o nome de “múltiplas hipóteses de trabalho”: manter várias explicações vivas ao mesmo tempo, para não se apaixonar por uma. <strong>Platt (1964)</strong> a transformou em método, a <em>strong inference</em> — formular as alternativas, desenhar o teste que <strong>exclui</strong> pelo menos uma, repetir — e argumentou que os campos que avançam rápido são os que fazem isso. <strong>Akaike (1974)</strong> deu a ela uma métrica, que é o que veremos hoje.</p>
 </div>
 </section>
-<section class="slide level2">
-
-</section></section>
+</section>
 <section>
 <section id="divergência-de-kullbackleibler" class="title-slide slide level1 secao center">
 <h1>2. Divergência de Kullback–Leibler</h1>
@@ -378,18 +373,12 @@ poisson 634.5 240.9 2  &lt;0.001</code></pre>
 </ul>
 </div>
 </section>
-<section class="slide level2">
-
-</section></section>
-<section>
+</section>
 <section id="intervalo" class="title-slide slide level1 secao center">
 <h1>Intervalo</h1>
 <p>15 minutos.</p>
 <p>Na volta: AICc, BIC, e quando usar cada um.</p>
 </section>
-<section class="slide level2">
-
-</section></section>
 <section>
 <section id="aicc-e-bic" class="title-slide slide level1 secao center">
 <h1>3. AICc e BIC</h1>
@@ -456,9 +445,7 @@ poisson 634.5 240.9 2  &lt;0.001</code></pre>
 </div>
 <p>Em ecologia, a premissa do BIC raramente é defensável: é implausível que o processo que gerou a comunidade esteja entre os cinco modelos que você escreveu. Por isso o AICc é o padrão da área. Mas o ponto de Aho e colegas é que a escolha entre os dois <strong>precede</strong> os dados, e deve ser justificada pela pergunta.</p>
 </section>
-<section class="slide level2">
-
-</section></section>
+</section>
 <section>
 <section id="pesos-de-akaike" class="title-slide slide level1 secao center">
 <h1>4. Pesos de Akaike</h1>
@@ -749,9 +736,7 @@ N containing models:     2         2       1         1      1 </code></pre>
 <p>Mediar coeficientes de modelos com preditoras colineares produz números difíceis de interpretar: o mesmo símbolo <span class="math inline">\(\beta\)</span> significa coisas diferentes em modelos diferentes.</p>
 </div>
 </section>
-<section class="slide level2">
-
-</section></section>
+</section>
 <section>
 <section id="o-que-não-fazer" class="title-slide slide level1 secao center">
 <h1>5. O que não fazer</h1>
@@ -964,9 +949,7 @@ Chain 1:   Gradient evaluated at the initial value is not finite.</code></pre>
 </div>
 <p>O ajuste por máxima verossimilhança tolera a escala ruim em silêncio; o MCMC não. Nesse sentido, o bayesiano é um detector de problemas que já estavam lá.</p>
 </section>
-<section class="slide level2">
-
-</section></section>
+</section>
 <section>
 <section id="bloco-2-o-fecho-bayesiano" class="title-slide slide level1 secao center">
 <h1>Bloco 2 — o fecho bayesiano</h1>
@@ -1133,9 +1116,7 @@ See help('pareto-k-diagnostic') for details.</code></pre>
 <p>Vocês não precisam escolher uma escola hoje. Precisam saber que existem duas, e não misturar o vocabulário das duas na mesma seção de métodos.</p>
 </div>
 </section>
-<section class="slide level2">
-
-</section></section>
+</section>
 <section>
 <section id="fechamento" class="title-slide slide level1 secao center">
 <h1>Fechamento</h1>
@@ -1225,7 +1206,7 @@ See help('pareto-k-diagnostic') for details.</code></pre>
     </div>
   <div class="quarto-auto-generated-content" style="display: none;">
 <div class="footer footer-default">
-<p>Análise de Dados Univariados · PPGBA/UFMS · 2026/2</p>
+<p>Modelos Lineares Generalizados · PPGBA/UFMS · 2026/2</p>
 </div>
 </div></div>
 

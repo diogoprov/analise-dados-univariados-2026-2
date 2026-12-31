@@ -1,6 +1,6 @@
 ---
 title: "Clínica Estatística e encerramento"
-subtitle: "Encontro 10 · Análise de Dados Univariados · PPGBA/UFMS"
+subtitle: "Encontro 10 · Modelos Lineares Generalizados · PPGBA/UFMS"
 author: "Diogo B. Provete"
 date: 2026-09-25
 date-format: "D [de] MMMM [de] YYYY"
@@ -13,7 +13,7 @@ format:
     auto-stretch: false
     preview-links: auto
     history: false
-    footer: "Análise de Dados Univariados · PPGBA/UFMS · 2026/2"
+    footer: "Modelos Lineares Generalizados · PPGBA/UFMS · 2026/2"
     code-overflow: wrap
     fig-align: center
     width: 1250
@@ -235,15 +235,11 @@ modelo que não ajustou, com diagnóstico honesto, é uma apresentação
 melhor que um resultado significativo sem diagnóstico.
 :::
 
----
-
 # Intervalo {.secao}
 
 15 minutos.
 
 Na volta: o encerramento: o arco da semana e o trabalho final.
-
----
 
 # Encerramento {.secao}
 

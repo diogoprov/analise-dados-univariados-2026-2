@@ -1,6 +1,6 @@
-# Análise de Dados Univariados — PPGBA/UFMS, 2026/2
+# Modelos Lineares Generalizados — PPGBA/UFMS, 2026/2
 
-Materiais da disciplina **Análise de Dados Univariados**, oferecida no formato
+Materiais da disciplina **Modelos Lineares Generalizados**, oferecida no formato
 intensivo de **21 a 25 de setembro de 2026** no Programa de Pós-Graduação em
 Biologia Animal da UFMS.
 

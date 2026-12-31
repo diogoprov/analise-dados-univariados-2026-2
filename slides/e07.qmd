@@ -1,6 +1,6 @@
 ---
 title: "GLMM I: por que efeitos aleatórios"
-subtitle: "Encontro 7 · Análise de Dados Univariados · PPGBA/UFMS"
+subtitle: "Encontro 7 · Modelos Lineares Generalizados · PPGBA/UFMS"
 author: "Diogo B. Provete"
 date: 2026-09-24
 date-format: "D [de] MMMM [de] YYYY"
@@ -13,7 +13,7 @@ format:
     auto-stretch: false
     preview-links: auto
     history: false
-    footer: "Análise de Dados Univariados · PPGBA/UFMS · 2026/2"
+    footer: "Modelos Lineares Generalizados · PPGBA/UFMS · 2026/2"
     code-overflow: wrap
     fig-align: center
     width: 1250
@@ -97,8 +97,6 @@ ggplot(rikz, aes(NAP, Richness, colour = Beach)) +
 
 **Em grupos:** qual o *n* desta análise — 45 ou 9? E que diferença isso
 faz?
-
----
 
 # 1. Pseudorreplicação {.secao}
 
@@ -204,8 +202,6 @@ c(n_original = nrow(rikz), n_agregado = nrow(por_praia),
 
 Agregar resolve a pseudorreplicação — e destrói a variação **dentro** das
 praias, que é justamente onde o NAP varia mais.
-
----
 
 # 2. O que é um efeito aleatório {.secao}
 
@@ -335,15 +331,11 @@ mixed-effects model?](https://doi.org/10.7717/peerj.12794) *PeerJ*
 antes de generalizar.
 :::
 
----
-
 # Intervalo {.secao}
 
 15 minutos.
 
 Na volta: intercepto e inclinação aleatórios.
-
----
 
 # 3. Intercepto e inclinação {.secao}
 
@@ -453,8 +445,6 @@ amostras encolheriam mais.
 É o mesmo princípio da regularização bayesiana — e, de fato, um efeito
 aleatório **é** uma prior sobre os níveis do fator. Voltamos a isso à
 tarde.
-
----
 
 # 4. Graus de liberdade {.secao}
 
@@ -593,8 +583,6 @@ anova(m_a, m_b)
 Comparar efeitos fixos com REML é um erro silencioso — o `anova.merMod`
 reajusta com ML automaticamente e avisa, mas o AIC calculado à mão, não.
 :::
-
----
 
 # Fechamento {.secao}
 

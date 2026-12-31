@@ -1,6 +1,6 @@
 ---
 title: "Distribuições de probabilidade e a família exponencial"
-subtitle: "Encontro 4 · Análise de Dados Univariados · PPGBA/UFMS"
+subtitle: "Encontro 4 · Modelos Lineares Generalizados · PPGBA/UFMS"
 author: "Diogo B. Provete"
 date: 2026-09-22
 date-format: "D [de] MMMM [de] YYYY"
@@ -13,7 +13,7 @@ format:
     auto-stretch: false
     preview-links: auto
     history: false
-    footer: "Análise de Dados Univariados · PPGBA/UFMS · 2026/2"
+    footer: "Modelos Lineares Generalizados · PPGBA/UFMS · 2026/2"
     code-overflow: wrap
     fig-align: center
     width: 1250
@@ -99,8 +99,6 @@ ggplot(penta, aes(Raillietiella_mottae)) +
 **Em grupos:** a espécie difere na carga parasitária? Que análise? E o que
 incomoda vocês nesse histograma?
 
----
-
 # 1. Variável aleatória {.secao}
 
 ---
@@ -138,8 +136,6 @@ tibble(n = c(rep("n = 20", 20), rep("n = 200", 200), rep("n = 2000", 2000)),
 
 Três amostras do **mesmo** processo Poisson com média 3. A amostra
 pequena não "parece" Poisson — e ainda assim é.
-
----
 
 # 2. As distribuições que importam {.secao}
 
@@ -247,8 +243,6 @@ tibble(x = seq(0.01, 20, .05)) |>
 Estritamente positiva e assimétrica: biomassa, tempo até um evento,
 concentração. Quase sempre melhor do que "log-transformar e usar Normal".
 
----
-
 # 3. A relação média–variância {.secao}
 
 ---
@@ -312,15 +306,11 @@ bind_rows(
 O mesmo truque do Encontro 2: simule sob cada hipótese e veja qual se
 parece com o que você tem.
 
----
-
 # Intervalo {.secao}
 
 15 minutos.
 
 Na volta: a família exponencial.
-
----
 
 # 4. A família exponencial {.secao}
 
@@ -386,8 +376,6 @@ não são um punhado de escolhas soltas — são vizinhas no mapa.
 O modelo linear gaussiano é o caso em que a família é Normal e a ligação
 é a identidade. Vocês já sabem GLM; só tinham visto um caso dele.
 :::
-
----
 
 # 5. Função de ligação {.secao}
 
@@ -475,8 +463,6 @@ Isto vale sobretudo para contagens e proporções. Para medidas contínuas
 positivas, transformar às vezes é razoável — mas a Gamma normalmente é
 melhor.
 :::
-
----
 
 # Fechamento {.secao}
 
